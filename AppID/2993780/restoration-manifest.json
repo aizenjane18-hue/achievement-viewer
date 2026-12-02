@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "2993780",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "002DAE74-00-gamedata.bin",
+      "sourcePath": "%APPDATA%\\GSE Saves\\2993780\\remote\\002DAE74-00-gamedata.bin",
+      "repoPath": "AppID/2993780/save/002DAE74-00-gamedata.bin",
+      "size": 58864,
+      "sha256": "B357DCB017674EEF7EB218FD375165B3C7545DAB83328A7162AB823F054FAF92"
+    }
+  ],
+  "repositoryFolder": "AppID/2993780"
+}
