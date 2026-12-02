@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "1446780",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Goldberg SteamEmu Saves",
+      "relativePath": "win64_save\\SS1_data001Slot.bin",
+      "sourcePath": "%APPDATA%\\Goldberg SteamEmu Saves\\1446780\\remote\\win64_save\\SS1_data001Slot.bin",
+      "repoPath": "AppID/1446780/save/win64_save/SS1_data001Slot.bin",
+      "size": 2912,
+      "sha256": "7D07AE370521FF0D7134CC35F9BF16AAF93D96F3FB029CF55FE19A62DE4218F4"
+    },
+    {
+      "rootKey": "Goldberg SteamEmu Saves",
+      "relativePath": "win64_save\\SS1_data002Slot.bin",
+      "sourcePath": "%APPDATA%\\Goldberg SteamEmu Saves\\1446780\\remote\\win64_save\\SS1_data002Slot.bin",
+      "repoPath": "AppID/1446780/save/win64_save/SS1_data002Slot.bin",
+      "size": 237940,
+      "sha256": "DC2BA7E5CAFF9FC2A53CA45FEBAB5B85BD195A5193FE69E263A36EADEA77FCFF"
+    },
+    {
+      "rootKey": "Goldberg SteamEmu Saves",
+      "relativePath": "win64_save\\SS1_data302Slot.bin",
+      "sourcePath": "%APPDATA%\\Goldberg SteamEmu Saves\\1446780\\remote\\win64_save\\SS1_data302Slot.bin",
+      "repoPath": "AppID/1446780/save/win64_save/SS1_data302Slot.bin",
+      "size": 23256,
+      "sha256": "4BE3C6E674424ABD158C5A76F912B4BB545C7B9693DAFAA947965DAC74985B31"
+    },
+    {
+      "rootKey": "Goldberg SteamEmu Saves",
+      "relativePath": "win64_save\\data00-1.bin",
+      "sourcePath": "%APPDATA%\\Goldberg SteamEmu Saves\\1446780\\remote\\win64_save\\data00-1.bin",
+      "repoPath": "AppID/1446780/save/win64_save/data00-1.bin",
+      "size": 529564,
+      "sha256": "95ACA93B422F61149080EBB189E5E32F1F253111BC707CB33ECE13BAEB7C66F5"
+    },
+    {
+      "rootKey": "Goldberg SteamEmu Saves",
+      "relativePath": "win64_save\\data001Slot.bin",
+      "sourcePath": "%APPDATA%\\Goldberg SteamEmu Saves\\1446780\\remote\\win64_save\\data001Slot.bin",
+      "repoPath": "AppID/1446780/save/win64_save/data001Slot.bin",
+      "size": 6834844,
+      "sha256": "13054A8093B36EA556E45A14C3B7CACC7D362F0BA734A4BC442708CD56334612"
+    }
+  ],
+  "repositoryFolder": "AppID/1446780"
+}
