@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "appId": "2638890",
   "achievementFormat": "json",
-  "achievementSourcePath": null,
-  "achievementSourceName": null,
+  "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\2638890\\achievements.json",
+  "achievementSourceName": "achievements.json",
   "saves": [
     {
       "rootKey": "GSE Saves",
