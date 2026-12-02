@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-chainedtogether",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Progress.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ChainedTogether\\Saved\\SaveGames\\Progress.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ChainedTogether/save/Saved/SaveGames/Progress.sav",
+      "size": 2304,
+      "sha256": "9F0F09BA7FDB22F059D6FCD2930737F81156B87276184E5A04E740FDB2CD524A"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ChainedTogether\\Saved\\SaveGames\\Save.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ChainedTogether/save/Saved/SaveGames/Save.sav",
+      "size": 1629,
+      "sha256": "86964686025B8479DB1102A5C628FD58E798EA04E83C5493CF5867A99A3D4E18"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/ChainedTogether"
+}
