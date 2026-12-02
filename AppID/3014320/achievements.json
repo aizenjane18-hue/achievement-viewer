@@ -1,0 +1,150 @@
+{
+  "ACH_ALEFAN_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ALL_ACHIEVEMENTS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ALL_BATTLE_JOBS_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ALL_HISTORIC_EQUIP_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ALL_LANDS_TRAVELED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ALL_MUSIC_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ALL_TRAVELERS_RECRUITED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ALL_TREASURES_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ARENA_CONSTRUCTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BASE_CONSTRUCTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BIFERGAN_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_BRAND_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_CHURCH_CONSTRUCTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_DAMAGE_OVER_9999": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_DOTHER_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_DRAGON_DEFEATED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_DREFAND_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_EBER_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ELFRIC_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ENDING_A": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ENDING_B": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_FARM_CONSTRUCTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_FIRST_8_MEMBER_BATTLE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_FIRST_ABILITY_LEARNED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_FIRST_BREAK": {
+    "earned": true,
+    "earned_time": 1785161757
+  },
+  "ACH_FIRST_BUILDING_CONSTRUCTED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_INVITE_RESIDENT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_KNOWN_200_RESIDENTS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MAX_BOOST_ACTION": {
+    "earned": true,
+    "earned_time": 1785161772
+  },
+  "ACH_MAX_TRAVELER_BOND": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_MUSEUM_CONSTRUCTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_OWN_SHIP": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_REACHED_HELL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_SHOP_CONSTRUCTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_SILTIGE_RING_OBTAINED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_TORCH_CONSTRUCTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_TOWN_LEVEL_MAX": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
