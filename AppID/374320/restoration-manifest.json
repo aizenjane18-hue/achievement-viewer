@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "appId": "374320",
   "achievementFormat": "json",
-  "achievementSourcePath": null,
-  "achievementSourceName": null,
+  "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\374320\\achievements.json",
+  "achievementSourceName": "achievements.json",
   "saves": [
     {
       "rootKey": "native-appdata-roaming",
