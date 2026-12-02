@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-mortalshell2",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MetaSaveGame.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames\\MetaSaveGame.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MortalShell2/save/Saved/SaveGames/MetaSaveGame.sav",
+      "size": 2261,
+      "sha256": "8F72E00C7225A8843CC70DCAA86C999442FC6EEE96FDE555290DDD3034BB8157"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MetaSaveGame.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames\\MetaSaveGame.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MortalShell2/save/Saved/SaveGames/MetaSaveGame.sav.bak",
+      "size": 2261,
+      "sha256": "8F72E00C7225A8843CC70DCAA86C999442FC6EEE96FDE555290DDD3034BB8157"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SpartaLastGood_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames\\SpartaLastGood_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MortalShell2/save/Saved/SaveGames/SpartaLastGood_0.sav",
+      "size": 61876,
+      "sha256": "E765F4E01226043B9BB2B49466B7C3BA36EA2167F5D8441F7B6EC30F686AD086"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SpartaLastGood_0.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames\\SpartaLastGood_0.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MortalShell2/save/Saved/SaveGames/SpartaLastGood_0.sav.bak",
+      "size": 66459,
+      "sha256": "6ABA98F6C13B234D748D73B87B3DC6EEB37FB173BD231FA7D809C82094F0EDA8"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\WorldState_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames\\WorldState_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MortalShell2/save/Saved/SaveGames/WorldState_0.sav",
+      "size": 62540,
+      "sha256": "20CE7C8975DC1EAE8E567CD18AFE1DE45FE16944D0531EB75FD23E7CBB0380CA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\WorldState_0.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames\\WorldState_0.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MortalShell2/save/Saved/SaveGames/WorldState_0.sav.bak",
+      "size": 61876,
+      "sha256": "E765F4E01226043B9BB2B49466B7C3BA36EA2167F5D8441F7B6EC30F686AD086"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/MortalShell2"
+}
