@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "1277400",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "mhr_slot_1.sav",
+      "sourcePath": "%APPDATA%\\GSE Saves\\1277400\\remote\\mhr_slot_1.sav",
+      "repoPath": "AppID/1277400/save/mhr_slot_1.sav",
+      "size": 8421552,
+      "sha256": "093BD6F43E3854DEA52A41D2624604A97F842B0B860C8E460D6D6D391811B379"
+    },
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "mhr_slot_2.sav",
+      "sourcePath": "%APPDATA%\\GSE Saves\\1277400\\remote\\mhr_slot_2.sav",
+      "repoPath": "AppID/1277400/save/mhr_slot_2.sav",
+      "size": 8421552,
+      "sha256": "2B13225BCCA24F61C34BD90654C7CA6BEE729A72641AAEE829AA5696888DF615"
+    },
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "mhr_slot_3.sav",
+      "sourcePath": "%APPDATA%\\GSE Saves\\1277400\\remote\\mhr_slot_3.sav",
+      "repoPath": "AppID/1277400/save/mhr_slot_3.sav",
+      "size": 8421552,
+      "sha256": "2B13225BCCA24F61C34BD90654C7CA6BEE729A72641AAEE829AA5696888DF615"
+    },
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "mhr_slot_auto.sav",
+      "sourcePath": "%APPDATA%\\GSE Saves\\1277400\\remote\\mhr_slot_auto.sav",
+      "repoPath": "AppID/1277400/save/mhr_slot_auto.sav",
+      "size": 8421552,
+      "sha256": "57B86DDD1E07D59496A14D87EFC33E374172766F9A4E873E970C361178B1AB23"
+    },
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "mhr_sys.sav",
+      "sourcePath": "%APPDATA%\\GSE Saves\\1277400\\remote\\mhr_sys.sav",
+      "repoPath": "AppID/1277400/save/mhr_sys.sav",
+      "size": 5264,
+      "sha256": "AA38ECC0368DF68E2A15C56043D7DFDBA872C9DF5BE803E7F77D41737CF98285"
+    }
+  ],
+  "repositoryFolder": "AppID/1277400"
+}
