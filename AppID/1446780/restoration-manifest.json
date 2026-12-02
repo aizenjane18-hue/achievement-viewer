@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "appId": "1446780",
   "achievementFormat": "json",
-  "achievementSourcePath": null,
-  "achievementSourceName": null,
+  "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\1446780\\achievements.json",
+  "achievementSourceName": "achievements.json",
   "saves": [
     {
       "rootKey": "Goldberg SteamEmu Saves",
