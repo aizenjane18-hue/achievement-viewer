@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-bbq",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame00_Player.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame00_Player.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame00_Player.sav",
+      "size": 29290,
+      "sha256": "98B658DBA827A30E4EFFFD593C93052727D66B674BF4A69B653C5F65F3D066BA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame00_Player_bak0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame00_Player_bak0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame00_Player_bak0.sav",
+      "size": 29290,
+      "sha256": "98B658DBA827A30E4EFFFD593C93052727D66B674BF4A69B653C5F65F3D066BA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame00_Player_bak1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame00_Player_bak1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame00_Player_bak1.sav",
+      "size": 28486,
+      "sha256": "028D1F862CD6098D1D4E8B60470708C20125377CD781A6D939AD24343429A572"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame00_Slot.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame00_Slot.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame00_Slot.sav",
+      "size": 2341,
+      "sha256": "099E5C86366304E77D89A683ED239FC4BDD57C7657ED11ED1CB8FBD50A15513D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame00_Slot_bak0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame00_Slot_bak0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame00_Slot_bak0.sav",
+      "size": 2341,
+      "sha256": "099E5C86366304E77D89A683ED239FC4BDD57C7657ED11ED1CB8FBD50A15513D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame00_Slot_bak1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame00_Slot_bak1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame00_Slot_bak1.sav",
+      "size": 2288,
+      "sha256": "1C8545DD19B89FA845690A62CCB770C833E33B12651B00278CE8B4E72D42CE56"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame01_Player.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame01_Player.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame01_Player.sav",
+      "size": 29561,
+      "sha256": "BD5121CCECF1EAA1819C70319CD58977A437ED7B11F8ED1DC00F4CA2975C2386"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame01_Player_bak0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame01_Player_bak0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame01_Player_bak0.sav",
+      "size": 29353,
+      "sha256": "1C922307CA32C521596E6D97B777615EABDB7968131A8968234518B6ACA14D34"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame01_Player_bak1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame01_Player_bak1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame01_Player_bak1.sav",
+      "size": 28521,
+      "sha256": "E99E26D812F15AD73690DC5DF63987363590F668993200C99C4E7C00ADA855B8"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame01_Slot.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame01_Slot.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame01_Slot.sav",
+      "size": 2341,
+      "sha256": "6032DFA9723EA9136B2A21EDC94F38F66F101DFDF69C1F9E898FCF9B8A333F98"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame01_Slot_bak0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame01_Slot_bak0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame01_Slot_bak0.sav",
+      "size": 2341,
+      "sha256": "5434AD3A7D7C53F24938441276F657D1AD0824EBCDB68D2562DBD5842D2716CD"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGame01_Slot_bak1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BBQ\\Saved\\SaveGames\\SaveGame01_Slot_bak1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BBQ/save/Saved/SaveGames/SaveGame01_Slot_bak1.sav",
+      "size": 2288,
+      "sha256": "8AF1C615C2D4042A1D3C1D537DA72195C60D5E2C07E852CF7A41B79CC7FF710F"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/BBQ"
+}
