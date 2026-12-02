@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-crimsonmoonng",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ControlMappings.sav",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\ControlMappings.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/ControlMappings.sav",
+      "size": 5121,
+      "sha256": "78FE6E88C3BCA687EC090BE70C4B674F147EE8BF5764AEB74F0A4B1AB5262CE9"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ControlMappings.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\ControlMappings.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/ControlMappings.sav.bak",
+      "size": 5022,
+      "sha256": "6299CC55953E8060DDA72C0E968DDCEA8EA3202120B501393D9AC6DCE0EDCDAA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player.backup.sav",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player.backup.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player.backup.sav",
+      "size": 2961,
+      "sha256": "C6713869EB2B6A9117B6061394ECC3010C9452111800E6CDE7376F7FE6DB4D01"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player.backup.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player.backup.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player.backup.sav.bak",
+      "size": 2961,
+      "sha256": "44A461375F53D7E9B1F08CA0331352BB0AE6F38D77A6ADC4A8A16A0C64420248"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player.sav",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player.sav",
+      "size": 2961,
+      "sha256": "C6713869EB2B6A9117B6061394ECC3010C9452111800E6CDE7376F7FE6DB4D01"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player.sav.bak",
+      "size": 2961,
+      "sha256": "44A461375F53D7E9B1F08CA0331352BB0AE6F38D77A6ADC4A8A16A0C64420248"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player_Character_0.backup.sav",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player_Character_0.backup.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player_Character_0.backup.sav",
+      "size": 48401,
+      "sha256": "6311970C801FB7745B505BE88D0E7D28F22FB16EA0BC26072380B306E9953675"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player_Character_0.backup.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player_Character_0.backup.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player_Character_0.backup.sav.bak",
+      "size": 64941,
+      "sha256": "D406871CF526B324E820D26AE9CABA05494999163FF31924A0BDAC1A1BA15740"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player_Character_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player_Character_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player_Character_0.sav",
+      "size": 48401,
+      "sha256": "6311970C801FB7745B505BE88D0E7D28F22FB16EA0BC26072380B306E9953675"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player_Character_0.sav.bak",
+      "sourcePath": "%LOCALAPPDATA%\\CrimsonMoonNG\\Saved\\SaveGames\\Player_Character_0.sav.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG/save/Saved/SaveGames/Player_Character_0.sav.bak",
+      "size": 64941,
+      "sha256": "D406871CF526B324E820D26AE9CABA05494999163FF31924A0BDAC1A1BA15740"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/CrimsonMoonNG"
+}
