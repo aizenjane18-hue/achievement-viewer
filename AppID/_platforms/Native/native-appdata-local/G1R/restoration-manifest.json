@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-g1r",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\G1R-001.sav",
+      "sourcePath": "%LOCALAPPDATA%\\G1R\\Saved\\SaveGames\\G1R-001.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/G1R/save/Saved/SaveGames/G1R-001.sav",
+      "size": 839138,
+      "sha256": "3B1E9DA21BA5399DD309370199F21AF7795311044FCA4EBE06F7E2647F0C1799"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PersistentAchievementData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\G1R\\Saved\\SaveGames\\PersistentAchievementData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/G1R/save/Saved/SaveGames/PersistentAchievementData.sav",
+      "size": 2115,
+      "sha256": "E10C8D7B9AF6830349AB6341A435297D5BD41C22709B1DDD1E3F8BFC924D6AD0"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PersistentDataList.sav",
+      "sourcePath": "%LOCALAPPDATA%\\G1R\\Saved\\SaveGames\\PersistentDataList.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/G1R/save/Saved/SaveGames/PersistentDataList.sav",
+      "size": 4397,
+      "sha256": "CEC8757776C71D5AE7C1D2DF1125D78B1EB5EBD255C847D83A9573C9D1D54B35"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Profile_0_Screenshots.sav",
+      "sourcePath": "%LOCALAPPDATA%\\G1R\\Saved\\SaveGames\\Profile_0_Screenshots.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/G1R/save/Saved/SaveGames/Profile_0_Screenshots.sav",
+      "size": 200487,
+      "sha256": "8322DCFA58BFCABE29A7DAE67AE67C3CBF84D82943BD58FA6EB3A75B3E4DB50B"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/G1R"
+}
