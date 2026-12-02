@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-projectcloudgame",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\playslot1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectCloudGame\\Saved\\SaveGames\\playslot1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectCloudGame/save/Saved/SaveGames/playslot1.sav",
+      "size": 98829,
+      "sha256": "B68B2F7A347847A7EEC275B623878659AC9A01C092C4E9FBEAC5BF86E09B2491"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\profileslot.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectCloudGame\\Saved\\SaveGames\\profileslot.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectCloudGame/save/Saved/SaveGames/profileslot.sav",
+      "size": 4230,
+      "sha256": "4792C35212A10436DA2A08872144AC3C6C291DDE4B6E16FE6A1ECBCB3AC8D115"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\systemoptionslot.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectCloudGame\\Saved\\SaveGames\\systemoptionslot.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectCloudGame/save/Saved/SaveGames/systemoptionslot.sav",
+      "size": 1959,
+      "sha256": "405952C4C23588DB132AC870A0D951A0AD2B1544CF03D4234139E30B1AD9841C"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/ProjectCloudGame"
+}
