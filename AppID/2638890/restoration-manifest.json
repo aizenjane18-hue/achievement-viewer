@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "2638890",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "win64_save\\data001Slot.bin",
+      "sourcePath": "%APPDATA%\\GSE Saves\\2638890\\remote\\win64_save\\data001Slot.bin",
+      "repoPath": "AppID/2638890/save/win64_save/data001Slot.bin",
+      "size": 3317100,
+      "sha256": "5E7148FD713AF99C93BB030F13E7F6C6855FB593B8ECAC79174FF03F92A347C9"
+    }
+  ],
+  "repositoryFolder": "AppID/2638890"
+}
