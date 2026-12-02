@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "431960",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "ChromaAppInfo.xml",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\wallpaper_engine\\ChromaAppInfo.xml",
+      "repoPath": "AppID/431960/save/ChromaAppInfo.xml",
+      "size": 389,
+      "sha256": "CCA2A688E945D08A0F4C047F18AB99C90E50E4781AE74C9BFF7AF686847C5E0A"
+    }
+  ],
+  "repositoryFolder": "AppID/431960"
+}
