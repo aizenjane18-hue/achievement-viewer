@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "3035570",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "6100\\ACMirage[AccountSave01].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\6100\\ACMirage[AccountSave01].save",
+      "repoPath": "AppID/3035570/save/native-appdata-roaming/6100/ACMirage[AccountSave01].save",
+      "size": 734,
+      "sha256": "2ABF3506FCA490C5C15950CBF7F867A3E31CB6E819ADC3EDE03EFAC0221BAE51"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "6100\\ACMirage[AutoSave01].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\6100\\ACMirage[AutoSave01].save",
+      "repoPath": "AppID/3035570/save/native-appdata-roaming/6100/ACMirage[AutoSave01].save",
+      "size": 76606,
+      "sha256": "6AD8296D2EF90CC206FD314F45734B241AF7E3B4B646C31D8C56698E829ED4BF"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "6100\\ACMirage[AutoSave02].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\6100\\ACMirage[AutoSave02].save",
+      "repoPath": "AppID/3035570/save/native-appdata-roaming/6100/ACMirage[AutoSave02].save",
+      "size": 70196,
+      "sha256": "962C0F2D426C2DBBFBF5EB22F54C5C5BB1D5D0D207C0F30C2EBFFA9A84929916"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "6100\\ACMirage[AutoSave03].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\6100\\ACMirage[AutoSave03].save",
+      "repoPath": "AppID/3035570/save/native-appdata-roaming/6100/ACMirage[AutoSave03].save",
+      "size": 74223,
+      "sha256": "48BA043394F76A7ADBC6375DB5F47EFE6A1DD79ED58E1EDA80514CB797F511FD"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "6100\\ACMirage[AutoSave04].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\6100\\ACMirage[AutoSave04].save",
+      "repoPath": "AppID/3035570/save/native-appdata-roaming/6100/ACMirage[AutoSave04].save",
+      "size": 76749,
+      "sha256": "031317BD3D1C0C5D7AF25D724E213F81BFBADF9D6DD76F88048359610C8C0E85"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "6100\\ACMirage[AutoSave05].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\6100\\ACMirage[AutoSave05].save",
+      "repoPath": "AppID/3035570/save/native-appdata-roaming/6100/ACMirage[AutoSave05].save",
+      "size": 75322,
+      "sha256": "D31EAE8D082FD132C4C719A7B4007B56A7D816B02737AE92C27482E2BE619A0A"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "6100\\ACMirage[Options].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\6100\\ACMirage[Options].save",
+      "repoPath": "AppID/3035570/save/native-appdata-roaming/6100/ACMirage[Options].save",
+      "size": 3255,
+      "sha256": "EF2A583527230DDE3BE695D9B7D134B2D45860C835F3590798C611C6B64AB1F2"
+    }
+  ],
+  "repositoryFolder": "AppID/3035570"
+}
