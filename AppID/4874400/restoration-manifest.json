@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "4874400",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "license.dat",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\framepacer\\license.dat",
+      "repoPath": "AppID/4874400/save/license.dat",
+      "size": 298,
+      "sha256": "CF19787A4A141CDF05657F3047C8D74799E893EDE4AB5A976E8DBF65B30D28A0"
+    }
+  ],
+  "repositoryFolder": "AppID/4874400"
+}
