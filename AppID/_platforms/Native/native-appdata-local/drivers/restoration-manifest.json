@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-drivers",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "RustDeskPrinterDriver\\RustDeskPrinterDriver.gpd",
+      "sourcePath": "%LOCALAPPDATA%\\rustdesk\\drivers\\RustDeskPrinterDriver\\RustDeskPrinterDriver.gpd",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/drivers/save/RustDeskPrinterDriver/RustDeskPrinterDriver.gpd",
+      "size": 68656,
+      "sha256": "ED48709C194F3D32603C99AF0607B566639F0BB198D721A3E43AF29AD76630F6"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/drivers"
+}
