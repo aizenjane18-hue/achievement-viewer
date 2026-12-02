@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "1150640",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "savegame.dat",
+      "sourcePath": "%APPDATA%\\GSE Saves\\1150640\\remote\\savegame.dat",
+      "repoPath": "AppID/1150640/save/savegame.dat",
+      "size": 44008,
+      "sha256": "8BB0E42A3E9263E471F196E292608062CD30DD5BFA531790CCAE47CD6D59A707"
+    }
+  ],
+  "repositoryFolder": "AppID/1150640"
+}
