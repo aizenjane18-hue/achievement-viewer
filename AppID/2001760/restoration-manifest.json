@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "2001760",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\borSaveDataMeta.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BeastOfReincarnation\\Saved\\SaveGames\\borSaveDataMeta.sav",
+      "repoPath": "AppID/2001760/save/native-appdata-local/Saved/SaveGames/borSaveDataMeta.sav",
+      "size": 2723,
+      "sha256": "EF6B74D2AA7BDFEDABE8593E0775C5DBC639C06E77F0C2DC6FFF2C88B2A433B9"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\borSaveDataMetabup0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BeastOfReincarnation\\Saved\\SaveGames\\borSaveDataMetabup0.sav",
+      "repoPath": "AppID/2001760/save/native-appdata-local/Saved/SaveGames/borSaveDataMetabup0.sav",
+      "size": 2723,
+      "sha256": "EF6B74D2AA7BDFEDABE8593E0775C5DBC639C06E77F0C2DC6FFF2C88B2A433B9"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\borSaveDataMetabup1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BeastOfReincarnation\\Saved\\SaveGames\\borSaveDataMetabup1.sav",
+      "repoPath": "AppID/2001760/save/native-appdata-local/Saved/SaveGames/borSaveDataMetabup1.sav",
+      "size": 2723,
+      "sha256": "EF6B74D2AA7BDFEDABE8593E0775C5DBC639C06E77F0C2DC6FFF2C88B2A433B9"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\borSaveDataNormal_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BeastOfReincarnation\\Saved\\SaveGames\\borSaveDataNormal_0.sav",
+      "repoPath": "AppID/2001760/save/native-appdata-local/Saved/SaveGames/borSaveDataNormal_0.sav",
+      "size": 49795,
+      "sha256": "72BBE0C4BDD8D4C32F91E180C2677AEC8C8C9E00F2D2686258718D53763FD8B6"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\borSaveDataNormal_AutoSave_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BeastOfReincarnation\\Saved\\SaveGames\\borSaveDataNormal_AutoSave_0.sav",
+      "repoPath": "AppID/2001760/save/native-appdata-local/Saved/SaveGames/borSaveDataNormal_AutoSave_0.sav",
+      "size": 22739,
+      "sha256": "7FBEBC1FAC6E5DF2DBEF0139E3EEBE57AB88110CE89570439F259B8E2B14DB03"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\borSaveDataNormal_AutoSave_1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BeastOfReincarnation\\Saved\\SaveGames\\borSaveDataNormal_AutoSave_1.sav",
+      "repoPath": "AppID/2001760/save/native-appdata-local/Saved/SaveGames/borSaveDataNormal_AutoSave_1.sav",
+      "size": 22755,
+      "sha256": "A209A53DD6A389677E06B2BCAA0209644B447C4703F16583DEF364B190D14529"
+    }
+  ],
+  "repositoryFolder": "AppID/2001760"
+}
