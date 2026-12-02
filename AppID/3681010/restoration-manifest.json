@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "3681010",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Savedata\\76561201928597686\\SAVEDATA00\\SAVEDATA.BIN",
+      "sourcePath": "%LOCALAPPDATA%\\KoeiTecmo\\NIOH3\\Savedata\\76561201928597686\\SAVEDATA00\\SAVEDATA.BIN",
+      "repoPath": "AppID/3681010/save/native-appdata-local/Savedata/76561201928597686/SAVEDATA00/SAVEDATA.BIN",
+      "size": 9437616,
+      "sha256": "59EE58E3D56FF17C7BB57DC3A3A6B52469EE34433BF9A86308D6D83DE8EF007D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Savedata\\76561201928597686\\SYSTEMSAVEDATA00\\SAVEDATA.BIN",
+      "sourcePath": "%LOCALAPPDATA%\\KoeiTecmo\\NIOH3\\Savedata\\76561201928597686\\SYSTEMSAVEDATA00\\SAVEDATA.BIN",
+      "repoPath": "AppID/3681010/save/native-appdata-local/Savedata/76561201928597686/SYSTEMSAVEDATA00/SAVEDATA.BIN",
+      "size": 235896,
+      "sha256": "325D8099D2F483F30D2C3AD969A73F86C9D182FF2DAF6423DA7024573D9CDE8C"
+    }
+  ],
+  "repositoryFolder": "AppID/3681010"
+}
