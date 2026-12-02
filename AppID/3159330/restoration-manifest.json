@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "3159330",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "8006\\ACShadows[AutoSave01].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\8006\\ACShadows[AutoSave01].save",
+      "repoPath": "AppID/3159330/save/native-appdata-roaming/8006/ACShadows[AutoSave01].save",
+      "size": 143851,
+      "sha256": "EE1D8AB065AEB69B59EF27620CB24892C05AE46A39AC1E614613BD482012A205"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "8006\\ACShadows[AutoSave02].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\8006\\ACShadows[AutoSave02].save",
+      "repoPath": "AppID/3159330/save/native-appdata-roaming/8006/ACShadows[AutoSave02].save",
+      "size": 146166,
+      "sha256": "00A389ED682F17DD6F247C9E00DCC8A033D56D6DCA02F3EC6C04292CA4A67702"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "8006\\ACShadows[Options].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\8006\\ACShadows[Options].save",
+      "repoPath": "AppID/3159330/save/native-appdata-roaming/8006/ACShadows[Options].save",
+      "size": 11766,
+      "sha256": "53B9DAD715FA5EE8D7052D87D7589FA969933AE217FD451C680AAD67F28768CE"
+    }
+  ],
+  "repositoryFolder": "AppID/3159330"
+}
