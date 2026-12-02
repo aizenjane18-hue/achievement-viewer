@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-bendgame",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960271872\\SaveGames\\checkpoint.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960271872\\SaveGames\\checkpoint.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960271872/SaveGames/checkpoint.sav",
+      "size": 44058,
+      "sha256": "48EF96258ACB5B93ABAD8A4C73E9D7B0F3BE7B3A2F1B19B57D9BA5086BB9F479"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960271872\\SaveGames\\mainmenu.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960271872\\SaveGames\\mainmenu.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960271872/SaveGames/mainmenu.sav",
+      "size": 172525,
+      "sha256": "AA6204DB1A989CDC0E7E38902B2566B2395DEB3FDF1CF716CE627D829CED4FFC"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960271872\\SaveGames\\profile.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960271872\\SaveGames\\profile.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960271872/SaveGames/profile.sav",
+      "size": 8574,
+      "sha256": "08B7E4AD01D952246A9CC0F4AF03A1BF5EB58D346ECCE2F95B28888695EB5854"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960287930\\SaveGames\\autosave01.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960287930\\SaveGames\\autosave01.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960287930/SaveGames/autosave01.sav",
+      "size": 435258,
+      "sha256": "635884913EA72400CACC04B05FF3476FF52BE3C3DB471D14B89E8881C23AB6BD"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960287930\\SaveGames\\autosave02.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960287930\\SaveGames\\autosave02.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960287930/SaveGames/autosave02.sav",
+      "size": 468238,
+      "sha256": "3565B18FCCE30B02FCF52A3933B88BFEA3631A2D67E2B5FEBF550EA0A428C57F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960287930\\SaveGames\\autosave03.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960287930\\SaveGames\\autosave03.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960287930/SaveGames/autosave03.sav",
+      "size": 475557,
+      "sha256": "1EF0B29C7B4C0F472B4AE55EE94CDD4A1842A2BEAB67FD2078BA8A3D06625B5F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960287930\\SaveGames\\checkpoint.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960287930\\SaveGames\\checkpoint.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960287930/SaveGames/checkpoint.sav",
+      "size": 476983,
+      "sha256": "70C0029B4D354EF4992A3C616BE0F2488CAA127BC6E26B0A7EE962237F5A960D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960287930\\SaveGames\\mainmenu.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960287930\\SaveGames\\mainmenu.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960287930/SaveGames/mainmenu.sav",
+      "size": 172268,
+      "sha256": "1DFAE8CEAE9C03592D103B24BC7088E0D72A76DB3F710C79FCBED3767E3B1342"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\76561197960287930\\SaveGames\\profile.sav",
+      "sourcePath": "%LOCALAPPDATA%\\BendGame\\Saved\\76561197960287930\\SaveGames\\profile.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/BendGame/save/Saved/76561197960287930/SaveGames/profile.sav",
+      "size": 10994,
+      "sha256": "FF931A10C9433C4B9FBCAB823A4E154B1FBC625F926C6A1F060409449C45D2E6"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/BendGame"
+}
