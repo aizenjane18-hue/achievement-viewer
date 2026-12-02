@@ -1,0 +1,460 @@
+{
+  "appid": "1446650",
+  "name": "BRAVELY DEFAULT II",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446650/header.jpg?t=1785245876",
+  "achievements": {
+    "ACHIEVEMENT_001": {
+      "name": "Onward to Adventure",
+      "description": "Make a first foray into the wider world.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "91.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_002": {
+      "name": "The Inner Ocean's Call",
+      "description": "Complete the Prologue.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "67.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_003": {
+      "name": "Chasing Mirages",
+      "description": "Complete Chapter 1.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "46.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_004": {
+      "name": "In the Garden of Magic and Madness",
+      "description": "Complete Chapter 2.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "38.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_005": {
+      "name": "The Fire of Belief",
+      "description": "Complete Chapter 3.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c8e676ddf8e63c09e023826cf2a4cbb2aac9e238.jpg",
+      "hidden": false,
+      "percent": "34.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_006": {
+      "name": "Ill Winds",
+      "description": "Complete Chapter 4.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "30.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_007": {
+      "name": "Twin Ages",
+      "description": "Complete Chapter 5.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "26.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_008": {
+      "name": "Twin Cages",
+      "description": "Complete Chapter 6.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c6dde5361cb5a54d531cf0e1cbfea3d728c174d4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "23.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_009": {
+      "name": "Twin Pages",
+      "description": "Complete Chapter 7.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "19.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_010": {
+      "name": "The Hard Way",
+      "description": "Complete the game on the hardest setting without changing the difficulty level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c690f01c0b940befe9184f27e3455b9225bc13a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/08e74c01edcc8a6dbefb45408393e5bc9d7ba60c.jpg",
+      "hidden": false,
+      "percent": "6.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_011": {
+      "name": "Challenge Seeker",
+      "description": "Complete 1 Hall of Tribulation.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "21.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_012": {
+      "name": "Self Surpasser",
+      "description": "Complete 3 Halls of Tribulation.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c8e676ddf8e63c09e023826cf2a4cbb2aac9e238.jpg",
+      "hidden": false,
+      "percent": "19.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_013": {
+      "name": "Death Defier",
+      "description": "Complete all Halls of Tribulation.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c6dde5361cb5a54d531cf0e1cbfea3d728c174d4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "16.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_014": {
+      "name": "A Dragon...? Whoa...",
+      "description": "Defeat the Lord of Dragons.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/b48bf56d8a5f687eab4686be10fc881082ebc15a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/48363d364987c3beecc5b767f6c6c69e65d09a5a.jpg",
+      "hidden": false,
+      "percent": "8.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_015": {
+      "name": "Master of One",
+      "description": "Master a job with one of your characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/fbe90f3b528303ae29b99826af44ff5d3c49fdf3.jpg",
+      "hidden": false,
+      "percent": "56.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_016": {
+      "name": "Master of All",
+      "description": "Master all of one of your characters' jobs.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "15.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_017": {
+      "name": "Living Legend",
+      "description": "Get one of your characters' jobs to legendary level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c6dde5361cb5a54d531cf0e1cbfea3d728c174d4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "23.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_018": {
+      "name": "Truly Legendary",
+      "description": "Get all of one of your characters' jobs to legendary level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c690f01c0b940befe9184f27e3455b9225bc13a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/48363d364987c3beecc5b767f6c6c69e65d09a5a.jpg",
+      "hidden": false,
+      "percent": "11.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_019": {
+      "name": "Little Helper",
+      "description": "Complete 5 side quests.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "67.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_020": {
+      "name": "Troubleshooter",
+      "description": "Complete 25 side quests.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "39.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_021": {
+      "name": "Problem Solver",
+      "description": "Complete 50 side quests.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "24.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_022": {
+      "name": "Full-Time Fixer",
+      "description": "Complete 80 side quests.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c690f01c0b940befe9184f27e3455b9225bc13a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/48363d364987c3beecc5b767f6c6c69e65d09a5a.jpg",
+      "hidden": false,
+      "percent": "15.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_023": {
+      "name": "Sea Legs",
+      "description": "Complete an exploratory expedition.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/fbe90f3b528303ae29b99826af44ff5d3c49fdf3.jpg",
+      "hidden": false,
+      "percent": "74.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_024": {
+      "name": "The ABCs of B 'n' D",
+      "description": "Complete the B 'n' D tutorial.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "41.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_025": {
+      "name": "B 'n' D Beginner",
+      "description": "Win a hand of B 'n' D.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "39.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_026": {
+      "name": "B 'n' D Contender",
+      "description": "Claim all of someone's B 'n' D cards.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c8e676ddf8e63c09e023826cf2a4cbb2aac9e238.jpg",
+      "hidden": false,
+      "percent": "21.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_027": {
+      "name": "B 'n' D Heavyweight",
+      "description": "Beat Martha in a game of B 'n' D.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c6dde5361cb5a54d531cf0e1cbfea3d728c174d4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/01efb7cf6315ad65a0d6e24e948e46badb067960.jpg",
+      "hidden": false,
+      "percent": "4.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_028": {
+      "name": "Wiper-Upper",
+      "description": "Win a game of B 'n' D with Wipeout rules.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c8e676ddf8e63c09e023826cf2a4cbb2aac9e238.jpg",
+      "hidden": false,
+      "percent": "14.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_029": {
+      "name": "Postmaster",
+      "description": "Win a game of B 'n' D with First Past the Post rules.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "14.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_030": {
+      "name": "Battle Wrapper",
+      "description": "Win a game of B 'n' D with Wraparound rules.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "12.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_031": {
+      "name": "Item Enthusiast",
+      "description": "Complete the Item Guide.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/b48bf56d8a5f687eab4686be10fc881082ebc15a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/08e74c01edcc8a6dbefb45408393e5bc9d7ba60c.jpg",
+      "hidden": false,
+      "percent": "4.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_032": {
+      "name": "Weapon Worshipper",
+      "description": "Complete the Weapon Guide.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c690f01c0b940befe9184f27e3455b9225bc13a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/08e74c01edcc8a6dbefb45408393e5bc9d7ba60c.jpg",
+      "hidden": false,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_033": {
+      "name": "Armour Aficionado",
+      "description": "Complete the Armour Guide.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/b48bf56d8a5f687eab4686be10fc881082ebc15a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/48363d364987c3beecc5b767f6c6c69e65d09a5a.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_034": {
+      "name": "Monster Maniac",
+      "description": "Complete the Monster Guide.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c690f01c0b940befe9184f27e3455b9225bc13a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/48363d364987c3beecc5b767f6c6c69e65d09a5a.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_035": {
+      "name": "Card Completist",
+      "description": "Complete the Card Binder.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c690f01c0b940befe9184f27e3455b9225bc13a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/08e74c01edcc8a6dbefb45408393e5bc9d7ba60c.jpg",
+      "hidden": false,
+      "percent": "3.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_036": {
+      "name": "Shower of Blossoming Bruises",
+      "description": "Perform a combo of 16 hits or more using the 'Attack' command.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c8e676ddf8e63c09e023826cf2a4cbb2aac9e238.jpg",
+      "hidden": false,
+      "percent": "24.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_037": {
+      "name": "Barrage of Black and Blue",
+      "description": "Perform a 32-hit combo using the 'Attack' command.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "5.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_038": {
+      "name": "Heavy Hitter",
+      "description": "Deliver a blow in battle that deals 9999 damage or more.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c8e676ddf8e63c09e023826cf2a4cbb2aac9e238.jpg",
+      "hidden": false,
+      "percent": "36.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_039": {
+      "name": "Fists of Steel",
+      "description": "Deal a 99999-damage blow in battle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/c6dde5361cb5a54d531cf0e1cbfea3d728c174d4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_040": {
+      "name": "Battle-Bruised",
+      "description": "Win 100 battles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "61.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_041": {
+      "name": "Battle-Scarred",
+      "description": "Win 500 battles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "34.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_042": {
+      "name": "Battle-Hardened",
+      "description": "Win 1000 battles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "18.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_043": {
+      "name": "Sea Dog",
+      "description": "Play for 10 hours.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "54.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_044": {
+      "name": "First Mate",
+      "description": "Play for 50 hours.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "24.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_045": {
+      "name": "Captain",
+      "description": "Play for 100 hours.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "6.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_046": {
+      "name": "Monster Tamer",
+      "description": "Capture 50 monsters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/bfe46c4c25626dcf042f9e47a9338fe3bafdbe79.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "27.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_047": {
+      "name": "Monster Whisperer",
+      "description": "Capture 100 monsters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/0c44113f2bfb98119a33bd2b47f341c514c4f5ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "21.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_048": {
+      "name": "Monster Master",
+      "description": "Capture 300 monsters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/5e9f6e631161a509b9688d740ffc48ced213d626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1192e2f40a145fe0a0fff902899a9927f7fdd21a.jpg",
+      "hidden": false,
+      "percent": "13.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_049": {
+      "name": "Half-Millionaire",
+      "description": "Earn 500000 pg.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/37b1c5b2699f71c9830d6d2c677a098481aa13d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/555b0d00e317f67a6a284da393287a7332c2a0d2.jpg",
+      "hidden": false,
+      "percent": "19.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_050": {
+      "name": "Millionaire",
+      "description": "Earn 1000000 pg.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/9666feea739e49d2f779d78d53af46b9fed9ba48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1446650/1aca8de2f9d56161e25568f81e6e33a93f941f05.jpg",
+      "hidden": false,
+      "percent": "13.4",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

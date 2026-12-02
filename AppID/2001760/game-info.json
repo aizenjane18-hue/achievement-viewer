@@ -1,0 +1,424 @@
+{
+  "appid": "2001760",
+  "name": "Beast of Reincarnation",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001760/d068139fe039e26a6a9d9f57ac5d89785b984d33/header.jpg?t=1788151394",
+  "achievements": {
+    "ACH_THE_END_OF_ALL_WISHES": {
+      "name": "Duty Fulfilled",
+      "description": "Unlock every achievement.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/69f17a29f62d63151a57e350c2cd18417c0806bb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/65d9d5118b32ec1845ad223e1d5afe79705bcf35.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "ACH_MASTER_OF_THE_SWORD": {
+      "name": "Blademaster",
+      "description": "Fully upgraded all of Emma's Blade Arts and Finishers.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d7e03c16044fd25d912d65905cb02554bccd1ca6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/cd539366b70d13a5f56030b22c185e5b07354bd3.jpg",
+      "hidden": true,
+      "percent": "4.6",
+      "group": "Base Game"
+    },
+    "ACH_PROFUSION_OF_FLOWERS": {
+      "name": "Floral Profusion",
+      "description": "Fully upgrade all of Koo's Bloom Arts.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/ecc917506dea8555b3f695f31c4b679b9589ca63.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/17de45a1e194fda82197c6047ea5e5e2870575b1.jpg",
+      "hidden": true,
+      "percent": "4.4",
+      "group": "Base Game"
+    },
+    "ACH_LIVE": {
+      "name": "Life After the End",
+      "description": "Reach the ending of the game.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/02e7ae77d9aeed3ee761a668bf08d97237a6b2db.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/7fc728ca2e2b26ffeea4d294635c21d3d8cb4675.jpg",
+      "hidden": true,
+      "percent": "27.5",
+      "group": "Base Game"
+    },
+    "ACH_BEAST_OF_REINCARNATION": {
+      "name": "The End of Reincarnation",
+      "description": "Defeat the Beast of Reincarnation.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d4586377b374c61d2d16b053c9da8a16ce55c7be.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/273626bb54d7cc1e301282a07888803654d1c341.jpg",
+      "hidden": true,
+      "percent": "27.5",
+      "group": "Base Game"
+    },
+    "ACH_CUT": {
+      "name": "Blade Enthusiast",
+      "description": "Fully upgrade every blade.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/9e48e4c9f96a878a4af97b34073ec2ddaa2240b5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5589585ed88e19a04b2e3dec5197fed96f4fe912.jpg",
+      "hidden": true,
+      "percent": "4.9",
+      "group": "Base Game"
+    },
+    "ACH_SHOOT": {
+      "name": "Munitions Master",
+      "description": "Fully upgrade every ranged weapon, arrow type, and bolt type.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/dab5c9f2312d429963c18bbc6787c34f98d39754.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5fdd3af7fb506f5effb664470c678e371939dd6d.jpg",
+      "hidden": true,
+      "percent": "6.6",
+      "group": "Base Game"
+    },
+    "ACH_WISH": {
+      "name": "Bestie",
+      "description": "Reach maximum rapport with Kagura.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/77cadeae79347ece37e5f25673c83cdebb880ba2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/ee42c0baa167ae3d81548dc6be5d78bb4ae70d08.jpg",
+      "hidden": true,
+      "percent": "35.9",
+      "group": "Base Game"
+    },
+    "ACH_TOGETHER_FOREVER": {
+      "name": "Closest Companion",
+      "description": "Reach maximum rapport with Koo.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/a491a20631e6f4fca6bf755ee3cdc5f97df2a043.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/1f4b3e8ca48bcdb6fc53cbec31684cc2a0e5e3cc.jpg",
+      "hidden": true,
+      "percent": "39.7",
+      "group": "Base Game"
+    },
+    "ACH_FAMILY_DINING_TABLE": {
+      "name": "Gourmand",
+      "description": "Obtain every book on both cooking and crops.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/17ad28e7a713c4eb9aec5e3febc1f3095e68a378.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/21f1e1f7149752142ea0cf3b7d27c788bafbf9d8.jpg",
+      "hidden": true,
+      "percent": "7.9",
+      "group": "Base Game"
+    },
+    "ACH_ALL_INFORMATION_GATHERING": {
+      "name": "Know-It-All",
+      "description": "Read every document.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/7ecbf26fec0c63bce3f1a43a9358e93f19b1a963.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f21cae83016f3bdb44f19cff47bfdf5f3ccbc5b9.jpg",
+      "hidden": true,
+      "percent": "6.7",
+      "group": "Base Game"
+    },
+    "ACH_THE_ULTIMATE_VESSEL": {
+      "name": "The Ultimate Vessel",
+      "description": "Reach level 100 with Emma.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/b9150f7a93856a7368599a20400b092ee94e5d9b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d628de0c996dabcb7f3fad1d0a094061050fb3b2.jpg",
+      "hidden": true,
+      "percent": "7.5",
+      "group": "Base Game"
+    },
+    "ACH_BEST_BUDDY": {
+      "name": "The Perfect Pal",
+      "description": "Reach level 100 with Koo.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/813fc92d9fef9df6b96e331aa30e52b7427a4ba8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/6038a4ef281d38c3e427c201628e786154d24397.jpg",
+      "hidden": true,
+      "percent": "7.4",
+      "group": "Base Game"
+    },
+    "ACH_THE_END_OF_REINCARNATION": {
+      "name": "Reincarnated",
+      "description": "Clear new game+.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5e7c92f9fac1c731b197b1fed0955d0b9595bebb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/04cfb408bb5eeeef83fe54fc18fd68fed975b080.jpg",
+      "hidden": true,
+      "percent": "3.9",
+      "group": "Base Game"
+    },
+    "ACH_THE_TRUTH_IS_HERE": {
+      "name": "Behold, the Truth",
+      "description": "Discover every painting of lore.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/491d383d8a66fde7cbdfa90fef7351c317d6813b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/ff2370c907774d9854a7e3e2421b863c2feb351a.jpg",
+      "hidden": true,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "ACH_AND_THE_SOUL_REVOLVES": {
+      "name": "Soul Returned",
+      "description": "Discover every shrine.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/cbca101014ff10bec677fce60ac4feff551934be.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/3687e6d672fe6d88ee2f2e9a3af756c40c21bc2c.jpg",
+      "hidden": true,
+      "percent": "6.8",
+      "group": "Base Game"
+    },
+    "ACH_A_LARGE_TREE_HAS_SPROUTED": {
+      "name": "Giant Tree Budburst",
+      "description": "Obtain all of Emma's skills.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/15d5787d7e5c0bdef6b2bfbaf70139259d44ab39.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/1d69cbcabdd8063b13f465f07cfe91c2f008aad3.jpg",
+      "hidden": true,
+      "percent": "6.2",
+      "group": "Base Game"
+    },
+    "ACH_BIG_TREE_BLOOMING": {
+      "name": "Giant Tree in Bloom",
+      "description": "Obtain all of Koo's skills.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/15218d8eacbf6d71854e6a6bacbd109fde0310f2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/b4318b1fdf143921dee0838b72c9fc5579c20e5c.jpg",
+      "hidden": true,
+      "percent": "5.5",
+      "group": "Base Game"
+    },
+    "ACH_ALL_RESTING_PLACE": {
+      "name": "Happy Camper",
+      "description": "Discover every campsite.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/107d74ae452f31d01b9e01d2756422bbcc409d31.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/988f8b3f78eff3d4d57d954ddbea88edf351c95d.jpg",
+      "hidden": false,
+      "percent": "5.5",
+      "group": "Base Game"
+    },
+    "ACH_SWORDS_COLLECTOR": {
+      "name": "Blade Collector",
+      "description": "Obtain every blade.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/11cff4989a1ed55eac279b6ec8d6309539486084.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/9a9fe81db0b166b9f2e73d9ae35d19ac43dbcbca.jpg",
+      "hidden": false,
+      "percent": "7.2",
+      "group": "Base Game"
+    },
+    "ACH_FORMULA_COLLECTOR": {
+      "name": "Manual Maniac",
+      "description": "Obtain the manuals for every arrow and bolt type.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/fea51be1415dd630411884d897be63ce1a4c5c34.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/75b7c580213de28660a1241817120ea86d23d665.jpg",
+      "hidden": false,
+      "percent": "13.5",
+      "group": "Base Game"
+    },
+    "ACH_PLANT_COLLECTOR": {
+      "name": "Green Thumb",
+      "description": "Obtain every type of seedling.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/88459cacb1f4a5651bdb6dce48d493fca8672217.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/9b7e3bb2ac20659d70594a788ee93f0c978dc778.jpg",
+      "hidden": false,
+      "percent": "28.5",
+      "group": "Base Game"
+    },
+    "ACH_LORE_GOLEM": {
+      "name": "Finders, Keepers",
+      "description": "Speak with 30 Keeper Golem.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/355bd401f85b9b97f414b8e2b3b72bb63bf775e0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/a22f4a0605fe6e8872c53a0fe0137c66c8751647.jpg",
+      "hidden": true,
+      "percent": "5.7",
+      "group": "Base Game"
+    },
+    "ACH_KENGO": {
+      "name": "Wandering Duelist",
+      "description": "Defeat every elite golem.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/62d45770f91e4668cf46989a0177921ce7ac229b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/3cd743e5b5b3ce3a3a2b3ddf8682b31acaedb6a9.jpg",
+      "hidden": true,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "ACH_DEGENERATION_OF_IMPURITY": {
+      "name": "Degeneration​",
+      "description": "Reset your attribute points for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/e94b96504331f57c031c0a7e815100666b2d68de.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/e0eb35f7ce1255ba6322ffef979acee3fb72a524.jpg",
+      "hidden": true,
+      "percent": "12.0",
+      "group": "Base Game"
+    },
+    "ACH_SEALER_EMMA": {
+      "name": "The Sealer",
+      "description": "Defeat 300 malefacts.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/ab6d25f16b7d080f86292eea20ee0ab3211dfde4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c9d6f2c8e0fd729eae285350855df36e575ae1c9.jpg",
+      "hidden": true,
+      "percent": "23.3",
+      "group": "Base Game"
+    },
+    "ACH_REQUIEM_FOR_EMMA": {
+      "name": "Repose for the Departed",
+      "description": "Defeat 300 golems.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d97dd3f1b647f76a45dda0c0865fb808252a2d4c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/a43e1415f88025f08e6b569889f0b655d2a86dc1.jpg",
+      "hidden": true,
+      "percent": "41.4",
+      "group": "Base Game"
+    },
+    "ACH_VERY_DEXTEROUS_FRONT_LEGS": {
+      "name": "Busy Paws",
+      "description": "Make items with Koo 30 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c42233744adff81e5003aa115e3fef123bb321e3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/1d789beb8eddf163b72122de63862cf928dea4e0.jpg",
+      "hidden": true,
+      "percent": "36.9",
+      "group": "Base Game"
+    },
+    "ACH_DELICIOUS": {
+      "name": "Snack Time",
+      "description": "Feed Koo a treat for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d97d31a46310f5ab53d0e7f973d8f2c2fa4280ca.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/56843db5f61c1a4564f727d67b87f731d5e6bae9.jpg",
+      "hidden": true,
+      "percent": "47.5",
+      "group": "Base Game"
+    },
+    "ACH_WITH_KAGURA": {
+      "name": "Knowing Me, Knowing You",
+      "description": "Have a deep talk with Kagura for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f709a5faede11a0ac8972f0280ddb84a4610ae64.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/4382e40b03b00f1a7cf385e62e16226ec9b1c96b.jpg",
+      "hidden": true,
+      "percent": "58.8",
+      "group": "Base Game"
+    },
+    "ACH_WITH_KUU": {
+      "name": "Man's Best Friend",
+      "description": "Have a deep talk with Koo for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/3e40533e0495d9d2b7f519a2c0f9efc4722295bb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/533f4f70227e505e5358109449d7bd476b5d6b62.jpg",
+      "hidden": true,
+      "percent": "63.8",
+      "group": "Base Game"
+    },
+    "ACH_CRESCENT": {
+      "name": "Horror in the Sky",
+      "description": "Look at the crescent moon.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/266c0768441a2a35b0982ff82e76b97ce7302280.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/b7fb87a8e975a8745601a3a8d80ba4afd3b5aebd.jpg",
+      "hidden": true,
+      "percent": "18.8",
+      "group": "Base Game"
+    },
+    "ACH_RESONANCE": {
+      "name": "Entangled",
+      "description": "Entangle with Koo for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/93c5d02e9c49b39764fce3ef51473e65ad0a48b9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/2a76e4e892c86c3b9c5a7136a6ad4a579caaa146.jpg",
+      "hidden": true,
+      "percent": "57.3",
+      "group": "Base Game"
+    },
+    "ACH_PURIFIER": {
+      "name": "Purifier's Mantle",
+      "description": "Obtain the Purifier's outfit.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/bb4ebe84dbe22bef021fe952b9d5b32727269b43.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/12291172de32bff0594d2b4ca6d63e85db6eab43.jpg",
+      "hidden": true,
+      "percent": "94.5",
+      "group": "Base Game"
+    },
+    "ACH_ENCAMPMENT": {
+      "name": "First Fire",
+      "description": "Discover your first campsite.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/6cb3d12e6354bc3ed1758523f7f597739b4d0fb9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/040f35c5dc83a6c6c9987e63982b72a955d90c6c.jpg",
+      "hidden": false,
+      "percent": "92.4",
+      "group": "Base Game"
+    },
+    "ACH_SHRINE": {
+      "name": "Place of Return",
+      "description": "Discover your first shrine.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f4b07d60ddf1e92157891d2432685d424ada0de7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/29e3f81e914292a629d8d940dba384b005980a49.jpg",
+      "hidden": false,
+      "percent": "52.1",
+      "group": "Base Game"
+    },
+    "ACH_GROWTH_OF_IMPURITY": {
+      "name": "Blight-Touched",
+      "description": "Enhance an attribute for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/beb9eece4bf54043d1ba5872fe9ad9f05dcf1365.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/04b75a3b52a3569218b595d068b199706cfd6757.jpg",
+      "hidden": false,
+      "percent": "82.7",
+      "group": "Base Game"
+    },
+    "ACH_NUSHI_SHIKA": {
+      "name": "Rangifer's End",
+      "description": "Defeat Rangifer.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c31c740349ab65f376fb2d0e09f7ce8b8e07da12.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/e9d0cb857d79243d9092b5d20a1d0c34e0f0abdf.jpg",
+      "hidden": true,
+      "percent": "54.0",
+      "group": "Base Game"
+    },
+    "ACH_NUSHI_SALAMANDER": {
+      "name": "Lacerta's End",
+      "description": "Defeat Lacerta.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/688b0b902c23a830408429e2077b1bcf01799ec2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5003b339ba523330bc93947c4bb0e2b0d3a109bf.jpg",
+      "hidden": true,
+      "percent": "44.8",
+      "group": "Base Game"
+    },
+    "ACH_NUSHI_KUMA": {
+      "name": "Ursa's End",
+      "description": "Defeat Ursa.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/e87d458adc424b457d77c889aa8ce8b769e41d66.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/e3b00634400f629bab5c087c71f2f5ce21ec5927.jpg",
+      "hidden": true,
+      "percent": "28.1",
+      "group": "Base Game"
+    },
+    "ACH_NUSHI_CROW": {
+      "name": "Corvus's End",
+      "description": "Defeat Corvus.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/80b55da64938933fdf4491bd1254a1ff19ded21b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/2e1b0778d62485d5cf66e3f8925d1efdd91bdc2d.jpg",
+      "hidden": true,
+      "percent": "30.9",
+      "group": "Base Game"
+    },
+    "ACH_NUSHI_WILD_BOAR": {
+      "name": "Erymanth's End",
+      "description": "Defeat Erymanth.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/8433aa46fb2f068ff9ae1d22be1281d41437a906.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d46401786b6b8199916f9619dbdd750f5c6b3e47.jpg",
+      "hidden": true,
+      "percent": "27.8",
+      "group": "Base Game"
+    },
+    "ACH_NUSHI_KU": {
+      "name": "Koo de Grâce",
+      "description": "Defeat Koo's Nushi form.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5d8c65fb3eba86c8e0cf6cb1aa24b3228706d586.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/7d2a0e83202b4dbdd3ed8f862c979a233a02e0a3.jpg",
+      "hidden": true,
+      "percent": "28.6",
+      "group": "Base Game"
+    },
+    "ACH_NUSHI_USHI": {
+      "name": "Taurus's End",
+      "description": "Defeat Taurus.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/bea4e0aa3b9cf868db67e6bd7bb1304f9d1f2c9e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/2a77fd5739080c7623b86300515a7620a59b3167.jpg",
+      "hidden": true,
+      "percent": "36.4",
+      "group": "Base Game"
+    },
+    "ACH_SHIDOU_AND_NUE": {
+      "name": "Shidou & Nue",
+      "description": "Defeat Shidou and Nue.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/1727df8980df6aa70da831cdd014c53ec3a6cafc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/246ef39af652712bca9d61d487ea165d79286bcf.jpg",
+      "hidden": true,
+      "percent": "28.0",
+      "group": "Base Game"
+    },
+    "ACH_KUNAI_AND_KIRIN": {
+      "name": "Kunai & Kirin",
+      "description": "Defeat Kunai and Kirin.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c364f837c865442360b618e35fd2e349a9e1f304.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/98f9714479f4f54ddf80f3b16d6e57123ca6fe29.jpg",
+      "hidden": true,
+      "percent": "27.8",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

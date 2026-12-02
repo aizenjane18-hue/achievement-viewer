@@ -1,0 +1,307 @@
+{
+  "appid": "1971650",
+  "name": "OCTOPATH TRAVELER II",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg?t=1788247720",
+  "achievements": {
+    "ALL_ACHIEVEMENT": {
+      "name": "A Story All Your Own",
+      "description": "Unlocked all achievements.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3d5ab0a233588745b985ce583343637b349c0a5f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/19bc2aa9bb9c92b6bc74b723ebfc4132d837762f.jpg",
+      "hidden": false,
+      "percent": "4.6",
+      "group": "Base Game"
+    },
+    "FIRST_BREAK": {
+      "name": "First Break",
+      "description": "Broke an enemy for the first time in battle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ba9c5edf7827ccf3404ea026acea671a0871999e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/0f51448c4c47c45f0012256076f51c07e27e86ad.jpg",
+      "hidden": false,
+      "percent": "90.7",
+      "group": "Base Game"
+    },
+    "FIRST_FULL_BOOST_ATTACK": {
+      "name": "Max Boost",
+      "description": "Acted at maximum boost for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/00c9ddd4c17714dc6f87c61ce8d8d3692f19cf38.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/0f4229d6a927a5dd455998dba0378498f331f8a5.jpg",
+      "hidden": false,
+      "percent": "78.4",
+      "group": "Base Game"
+    },
+    "FIRST_ABILITY_ACQUISTION": {
+      "name": "A New Skill",
+      "description": "Learned a skill for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/d2a4f2ff67fe397b68353454c3734bdaf80c3ea5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/db106bd1fdbba3b082b3994e3795dd6d16991a59.jpg",
+      "hidden": false,
+      "percent": "77.3",
+      "group": "Base Game"
+    },
+    "ONE_CHAPTER_CLEAR": {
+      "name": "The Journey Begins",
+      "description": "Embarked on a journey.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3fb02717368c4f6a7a35f024671ec46ac9e2b43a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/54f662b3a3534329d05d79fb9411ec0cd7e64393.jpg",
+      "hidden": false,
+      "percent": "78.4",
+      "group": "Base Game"
+    },
+    "FIRST_LINER_SHIP": {
+      "name": "Setting Sail",
+      "description": "Rode the ferry to a new land.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/c9caa5deebe92a7a9d50c5289c625322ff78fc81.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3cabc3bdfa9d4d2218f5291557fe4eb49d242630.jpg",
+      "hidden": false,
+      "percent": "63.6",
+      "group": "Base Game"
+    },
+    "JOINED_PLAYER_CHARACTER": {
+      "name": "Eight Travelers",
+      "description": "Gathered all eight travelers.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/55c49b31c94ed4ebdd09f8432db46a65ad3c6487.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/22998ea86b2b524f74fef47ccfdef6f098963a72.jpg",
+      "hidden": false,
+      "percent": "45.8",
+      "group": "Base Game"
+    },
+    "CLEAR_GAK_STORY": {
+      "name": "An Answer, a Journey",
+      "description": "Completed Osvald's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/4a39fc873092818a07d89c44350e8368f170b4ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/397302ca4c15057e13b9997059d4d5d2b9d7a077.jpg",
+      "hidden": false,
+      "percent": "26.3",
+      "group": "Base Game"
+    },
+    "CLEAR_KUS_STORY": {
+      "name": "Eir's Apothecaries",
+      "description": "Completed Castti's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/6db42ae090e940a1ce24ca9e44718a2634c754af.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ed1bf166f8e00832d505932fdd962dd5fcebf98d.jpg",
+      "hidden": false,
+      "percent": "25.4",
+      "group": "Base Game"
+    },
+    "CLEAR_TOU_STORY": {
+      "name": "The Collar Removed",
+      "description": "Completed Throné's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/2ce32bc030d36aa90b658adaba59f5c694cd0d0f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/a66f888ef04a8fcd3c78c7b63373ff63d2d69afb.jpg",
+      "hidden": false,
+      "percent": "27.9",
+      "group": "Base Game"
+    },
+    "CLEAR_KAR_STORY": {
+      "name": "Protector of the Island",
+      "description": "Completed Ochette's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ddc7cb6b2b906ae64886efb6cbb3f5a6a06640d5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/781948ed0a05e3092d09c0f0291ef7332acb6ded.jpg",
+      "hidden": false,
+      "percent": "27.3",
+      "group": "Base Game"
+    },
+    "CLEAR_SHO_STORY": {
+      "name": "The Road to Prosperity",
+      "description": "Completed Partitio's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/6dda714a95cc1b3ec91c62c46656c9e8cac47e89.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/082d11f1bfae26067b840d3962d16106c9667d45.jpg",
+      "hidden": false,
+      "percent": "26.4",
+      "group": "Base Game"
+    },
+    "CLEAR_ODO_STORY": {
+      "name": "Agnea the Star",
+      "description": "Completed Agnea's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ad31bc986407c978579ae6196968442e0b30e7b5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/468edc2c0023994f655e39a52084b31566a7ce08.jpg",
+      "hidden": false,
+      "percent": "24.4",
+      "group": "Base Game"
+    },
+    "CLEAR_SIN_STORY": {
+      "name": "The Truth Lies in the Flame",
+      "description": "Completed Temenos's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/4cb3e24ecd4b72357f461b5edefc117b8b98c602.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/c537781ac0f00f60f68d25e72213b44e758b2445.jpg",
+      "hidden": false,
+      "percent": "25.2",
+      "group": "Base Game"
+    },
+    "CLEAR_KEN_STORY": {
+      "name": "Clear Skies",
+      "description": "Completed Hikari's story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/8085de65ea09c34fa796f5ff5df0665a764b3eb9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/a4eeee35b4b68b94c6e54c1dc6688f2a5b2b8fc0.jpg",
+      "hidden": false,
+      "percent": "27.7",
+      "group": "Base Game"
+    },
+    "FIRST_DIVINE_ABILITY_ACQUISITION": {
+      "name": "Master of Your Craft",
+      "description": "Learned a job's divine skill.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3d7f3b05ff073d35cc35092b313e1657efd0d78a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/f0aefe3c1aecc4d3e69213728f58daa65420a313.jpg",
+      "hidden": false,
+      "percent": "43.5",
+      "group": "Base Game"
+    },
+    "CLEAR_ODO_KEN_COUPLE_STORY": {
+      "name": "By the Light of the Heart",
+      "description": "Completed Agnea and Hikari's Crossed Path.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/24c2aa01a172df90925ef7cfbaddfbfa561073f3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/d1366421a9bc5c323badbdfd9ff4491626dbdc96.jpg",
+      "hidden": true,
+      "percent": "21.9",
+      "group": "Base Game"
+    },
+    "CLEAR_SIN_TOU_COUPLE_STORY": {
+      "name": "The Detective and His Assistant",
+      "description": "Completed Temenos and Throné's Crossed Path.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/7b903c7375443ed7e851bcb53405ffa8eb8dc9f7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ea34281ad56adb4c309b0d9744a110517fe79989.jpg",
+      "hidden": true,
+      "percent": "22.0",
+      "group": "Base Game"
+    },
+    "CLEAR_KUS_KAR_COUPLE_STORY": {
+      "name": "A Peaceful Little Forest",
+      "description": "Completed Castti and Ochette's Crossed Path.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/43ee0fc7a257714de7bd41da2c5ed9e3902d9e12.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/4ad1c0120dd2bec52b1b9dd2c62668676a9d4cd4.jpg",
+      "hidden": true,
+      "percent": "21.6",
+      "group": "Base Game"
+    },
+    "CLEAR_GAK_SHO_COUPLE_STORY": {
+      "name": "Mysteries of the Night Sky",
+      "description": "Completed Osvald and Partitio's Crossed Path.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/10379af2f044927757d6665cdb12b205697e46f8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/cd25f9883f70014ef5060a0bcd4bdaf28de4b8f1.jpg",
+      "hidden": true,
+      "percent": "21.3",
+      "group": "Base Game"
+    },
+    "CLEAR_LAST_CHAPTER": {
+      "name": "Dawn Breaks",
+      "description": "Returned dawn to the world.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/0cd5e069229726642d19907590d40369a8837eed.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/0a5e5e5053f2fac564747c8141e7996ee0655405.jpg",
+      "hidden": true,
+      "percent": "16.1",
+      "group": "Base Game"
+    },
+    "CLEAR_EPILOGUE": {
+      "name": "Octopath Traveler",
+      "description": "Approached the end of your journey.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/e00b89573937d1051adbb6bab024095d25f58248.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/525d7d4cfff29f04a120d1bf7722292a01f71a78.jpg",
+      "hidden": false,
+      "percent": "14.2",
+      "group": "Base Game"
+    },
+    "ACQUISITION_ALL_ADVANCED_ABILITY": {
+      "name": "EX Skill Master",
+      "description": "Learned all EX skills.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/43488a3a1a4cf6dd8e08b7328735dff2b9361b1d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/da61141c33906f3101cc047c99d96e166c52ed3e.jpg",
+      "hidden": false,
+      "percent": "16.4",
+      "group": "Base Game"
+    },
+    "GET_ALL_JOB_ITEM": {
+      "name": "Job Master",
+      "description": "Learned all secondary jobs.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3168fd2fa3c77cef0bf595bfa69744e1984f8fb4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/05c5964019f33840187bfe08d882c26bb8cee202.jpg",
+      "hidden": false,
+      "percent": "19.5",
+      "group": "Base Game"
+    },
+    "ALL_VISTED_MAP": {
+      "name": "Master of Solistia",
+      "description": "Traveled to every location on the map.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/18e6d0c178222fe9e11314d59ed749b485cbb942.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/902e07cd2b103199fa96235f26b0e037e1542b21.jpg",
+      "hidden": false,
+      "percent": "6.4",
+      "group": "Base Game"
+    },
+    "FIRST_9999_DAMAGE": {
+      "name": "Hard Hitter",
+      "description": "Dealt 9,999 or more damage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/06db760585232f14d409322efa51f7c68f78e179.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/d4577484e4d4a4165b9d2dd91062dba60d2471e0.jpg",
+      "hidden": false,
+      "percent": "40.7",
+      "group": "Base Game"
+    },
+    "CLEAR_EX_BOSS": {
+      "name": "Gate to the Netherworld",
+      "description": "Defeated the netherworldly threat.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/6c693e9b6d2e0d28d3f3d832278b7902b4b79976.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/571f0318dee6277425a503d345c0f53d2d7feed2.jpg",
+      "hidden": true,
+      "percent": "7.4",
+      "group": "Base Game"
+    },
+    "CLEAR_ALL_SUB_STORY": {
+      "name": "Worth the Detour",
+      "description": "Finished all side stories.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/4029d16e0965811a2e8855a43e11e3fb22af7e5e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/14062c4f5836f25cec0af4cbf0b7a49a6e74f91a.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "GET_MUSIC_RECORD": {
+      "name": "Record Collector",
+      "description": "Obtained all records.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/5ae84063b8366bdb0aa6e2e9961d726ef29879b9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/bf08af08784a02d52a1f34636cb5722f28e94496.jpg",
+      "hidden": true,
+      "percent": "6.1",
+      "group": "Base Game"
+    },
+    "GET_BATTLE_TASTED_WEAPON": {
+      "name": "Battle-Tested Gear",
+      "description": "Obtained all battle-tested equipment.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/c5c842b0f6a264aaa67158f41fc71c5088aac0f7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/b86180c31360c5fcd36b2b17c2b90afcd982a079.jpg",
+      "hidden": false,
+      "percent": "11.2",
+      "group": "Base Game"
+    },
+    "INFORMATION_FIELD_COMMAND_SUCCESS_100": {
+      "name": "Informed Adventurer",
+      "description": "Gleaned information from 100 townspeople.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/efb0944371d614b2f175fe564ef8dfa748ede7f0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/aa549330a47b7f2b829aa57457853c9e40b7f05c.jpg",
+      "hidden": false,
+      "percent": "42.2",
+      "group": "Base Game"
+    },
+    "FOLLOWING_NPC_4_PERSON": {
+      "name": "Octopath Traveler...?",
+      "description": "Brought along four townspeople at once.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/c8a69e709fa0817d4e567d186acaa160c56f581c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/0e5ca914f39aff96ce34d641e7d76ccbde46cf9e.jpg",
+      "hidden": true,
+      "percent": "11.3",
+      "group": "Base Game"
+    },
+    "STUN_NPC": {
+      "name": "100 Out Cold",
+      "description": "Soothed or knocked 100 townspeople unconscious.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/9029085431fc5273fd946294cda8af8f987ee4f2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/5b6d6c2fe504b71e975c94bbdc7d8b54f5269eb6.jpg",
+      "hidden": true,
+      "percent": "6.1",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

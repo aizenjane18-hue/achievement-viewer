@@ -1,0 +1,460 @@
+{
+  "appid": "2833580",
+  "name": "BRAVELY DEFAULT FLYING FAIRY HD Remaster",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2833580/560d12106258dde9bc4ac258cbe8e71d540eb8f5/header.jpg?t=1788836542",
+  "achievements": {
+    "NEW_ACHIEVEMENT_1_1": {
+      "name": "On the Precipice of Despair",
+      "description": "Tiz heads to the Great Chasm to learn the state of Norende Village.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/e0162e616f8559e8ed425ec4b67227b785b1b911.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/1b5841ed888e20256803a7d6ba6342927e557e4b.jpg",
+      "hidden": true,
+      "percent": "94.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_2": {
+      "name": "Sit & Stay Are Tricks for Dogs",
+      "description": "Agnès, the vestal of wind pursued by the duchy, heads to the Wind Temple with her party.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/5dc86e3d30131a0610ac3b5c1e3f4cfcd8294ffa.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/713c27a70414cea98ec242c1227f3e712ca6d674.jpg",
+      "hidden": true,
+      "percent": "66.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_3": {
+      "name": "One Day, Beneath a Blue Sky",
+      "description": "Their airship damaged by the dark knight, the party attempts to cross the Miasma Woods.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/51c93a1ca8d319820766c1e689227d2a343e232b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/71005c628bcedca34ed917f7fdf4c7b142dad3be.jpg",
+      "hidden": true,
+      "percent": "51.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_4": {
+      "name": "Beloved Bonds",
+      "description": "A giant ship appears before the party as they sail into the cleansed Outer Sea.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/e6f29a97d6976cf4e4e666e3045eceb7e5467877.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/63223a1874ecde8a9a9d5f7158a8aa0b5175fcc0.jpg",
+      "hidden": true,
+      "percent": "42.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_5": {
+      "name": "Black and White",
+      "description": "With the means to cross the lofty peaks, the party enters the heart of the duchy.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/38445ba606f8c5bc3584b0c0fb36f679fbf97439.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/8f7ac192234dffdeb72f8c8cdb3e43e32859ed73.jpg",
+      "hidden": true,
+      "percent": "33.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_6": {
+      "name": "Yesterday’s Scenery",
+      "description": "After being enveloped in light and losing consciousness, Tiz awakens in familiar surroundings.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/f3dc28527c2f5592c2e9675259c7b7fdd5a11896.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/725a519df40d4705767a548bf5139ee3dde5538a.jpg",
+      "hidden": true,
+      "percent": "27.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_7": {
+      "name": "A World of Echoes: Equal",
+      "description": "The party once again sets out to cleanse the world, though something is strange about it.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/c31761821eda2ba20b1f045896a2d5b37dcbfeb4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/defcdacb6325766135eb4512b702bb52d1c0f014.jpg",
+      "hidden": true,
+      "percent": "21.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_8": {
+      "name": "A World of Echoes: Dash",
+      "description": "In a world of echoes, Ringabel’s memory gradually returns, bringing him closer to the truth.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/0f3bf32a7cc1a8ac09c4cbd7b78a4564c7a2d206.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/0f78834832ba663d6e7911a2030b387319cdb1ee.jpg",
+      "hidden": true,
+      "percent": "17.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_9": {
+      "name": "A World of Echoes: Circle",
+      "description": "The journey begins anew in a similarly different world.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/90a3f5efb1a4cb0d5dca5adcfa11c48823949c34.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/369ba1796aaf1e98e4197b4bd4db6dfc04483ef9.jpg",
+      "hidden": true,
+      "percent": "15.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_10": {
+      "name": "Lying Airy",
+      "description": "Evil threatens the wind vestal determined to destroy the crystal.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/fe6bf554575355e2d248166f622c72732bb6aafb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/b228ab082893fd5639a3cb8a05b8325f0b8af300.jpg",
+      "hidden": true,
+      "percent": "16.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_11": {
+      "name": "Bravely Default",
+      "description": "The party joyfully awakens and runs onto the deck, believing their journey at an end.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/dc0d509431528bab4a78d25612fe1287287600f8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/cd561d5ab9ba110f066a5de8cddaeb4c9244eecb.jpg",
+      "hidden": true,
+      "percent": "14.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_12": {
+      "name": "The Long Battle Ends",
+      "description": "The party reaches one end to a journey.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/16c56220dc7a45419840b7805ef27bfdba8ea99a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/1c4e9944701c6bb88d2faf8ab272acad013018b6.jpg",
+      "hidden": true,
+      "percent": "15.2",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_13": {
+      "name": "A Place to Call Home",
+      "description": "My story with you, who gave me the courage to stand up, ends.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/46136d0ec188b270762707cfcf57ed346e5c1066.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/008ce523333d5a1d88fb816f02879eef0e015b8e.jpg",
+      "hidden": true,
+      "percent": "13.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_14": {
+      "name": "The Wind Crystal Awakened",
+      "description": "Awakened the Wind Crystal.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/5fce08aefd59921e23310626083c4ea7a3daf9a8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/0514b2ffb921236010e51054afa2d7a5b9ec356c.jpg",
+      "hidden": true,
+      "percent": "53.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_15": {
+      "name": "The Water Crystal Awakened",
+      "description": "Awakened the Water Crystal.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/3d512fed71490846a45e887ab8cb3cf45cf6489a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/2561e8cf5cb4a0dc8fc4881e06fd1d81cbf556de.jpg",
+      "hidden": true,
+      "percent": "43.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_16": {
+      "name": "The Fire Crystal Awakened",
+      "description": "Awakened the Fire Crystal.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/4bc540617581544a4e74806248c489ea3a6d44b5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/37962655edadfa6a006dc2ba34db7d7ce2e03151.jpg",
+      "hidden": true,
+      "percent": "35.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_17": {
+      "name": "The Earth Crystal Awakened",
+      "description": "Awakened the Earth Crystal.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/5ba2e31f893441855e2d08e16fa6b0752ebf47a1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/3e2aabe93895d0b2132ffc6520d988aa8ca47de6.jpg",
+      "hidden": true,
+      "percent": "28.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_18": {
+      "name": "Possibilities in Hand",
+      "description": "Acquired an asterisk.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/17e33e2c5753c7228f754d87b7f95827be136fa9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/b715e3f8a075bb651acc86cefe98a8c4497df985.jpg",
+      "hidden": false,
+      "percent": "79.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_19": {
+      "name": "Every Sparkle",
+      "description": "Acquired every asterisk.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/d8abbfc617ca1e9dac167a6346dae2a060be37a2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/5e98c89690d9b02b378db38e64566a02f51e063b.jpg",
+      "hidden": false,
+      "percent": "17.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_20": {
+      "name": "Master of One",
+      "description": "Reached level 14 with one job.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/cdb6e19772ef6be5bde7f952a4be66a2957ddb21.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/b36e8bbc0d5fb73e8e6dd9a389034712eca14cd4.jpg",
+      "hidden": false,
+      "percent": "32.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_21": {
+      "name": "Master of All",
+      "description": "Reached level 14 with every job.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/6533619fd8d1873cc6061605532be8d4e6ffd209.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/6f93a968f4e6ad6893eddff7e6e76112edebbc4c.jpg",
+      "hidden": false,
+      "percent": "11.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_22": {
+      "name": "Item Encyclopedia Complete!",
+      "description": "Completed the item encyclopedia.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/53aa96d71a7eaa76d006bf6d8392bc8b5bb7c106.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/7bfe6faf82ef83fccab5e4452c30741f39b81ed7.jpg",
+      "hidden": false,
+      "percent": "4.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_23": {
+      "name": "Weapon Encyclopedia Complete!",
+      "description": "Completed the weapon encyclopedia.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/e37d4d38286346621ccc4a6ee26aedeb6e808c66.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/653e0dd23109957a0a364309c7166812eb08354d.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_24": {
+      "name": "Armor Encyclopedia Complete!",
+      "description": "Completed the armor encyclopedia.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/b0a0348d1af17b551ae83a71e8a14afb28b1c358.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/584932ad5025f360af63e9288fee065ca4bc88b3.jpg",
+      "hidden": false,
+      "percent": "5.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_25": {
+      "name": "Bestiary Complete!",
+      "description": "Completed the bestiary.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/7d5ee607f398d712f0cc47f5aa341c8e70c5f873.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/19feaab87bc8805e50ef5d3bc0eff10090b3b63f.jpg",
+      "hidden": false,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_26": {
+      "name": "Supreme Genes",
+      "description": "Learned every genome ability.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/d7d4a5469cf400f330609366ea5fa477bd1b41cb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/db45039baf276db3efadab1ac5a59d6f9d6fb2ed.jpg",
+      "hidden": false,
+      "percent": "3.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_27": {
+      "name": "Experiment Complete",
+      "description": "Completed every compounding recipe.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/0a66f56d8cc833a21cdbb9256aebde1a0402c8ee.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/16c6e48bd873a198301adfd54b89d63461b9c26d.jpg",
+      "hidden": false,
+      "percent": "3.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_28": {
+      "name": "Omniscient",
+      "description": "Purchased every white, black, and time magic scroll.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/78e7d23241931c779ccdf3c87d70990d8b10f6d9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/147902c5d712ff99283243430e579154d320b6db.jpg",
+      "hidden": false,
+      "percent": "17.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_29": {
+      "name": "Here to Serve",
+      "description": "Conquered every summon.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/2b9776b007f2ab2dced05e56edd6279ffe103f28.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/68d138311a08c0b8cb41228235d131f1e958c5f5.jpg",
+      "hidden": false,
+      "percent": "14.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_30": {
+      "name": "How Do You Do?",
+      "description": "Found a passing soul for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/59178908e863eb46e18d05cc24c41fb6bef0332f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/b2a563fe4c4dddf6998b4be9d23aea72f4b4bfaf.jpg",
+      "hidden": false,
+      "percent": "77.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_31": {
+      "name": "Best Friends",
+      "description": "Reached maximum affinity with a friend.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/485a1c0a4a65d8469f2ac0a587b416b3adfc111e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/7166baad84bbd9517f7dfbed37373c2fec774b71.jpg",
+      "hidden": false,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_32": {
+      "name": "Goof-Off",
+      "description": "Played with Airy in the menu.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/52349408751f71dbc6d5aee06c50103c9aad0364.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/7d57ddc4d0b498858a40ed1baf29a2fad08b8b84.jpg",
+      "hidden": true,
+      "percent": "10.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_33": {
+      "name": "Commence Reconstruction!",
+      "description": "Constructed a facility or cleared an obstruction in Norende.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/9a94893da8eecb81c762d7d0814b6156e5839fbc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/5d10cf41442ef93c7fe8553a945e554ad454b66b.jpg",
+      "hidden": false,
+      "percent": "76.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_34": {
+      "name": "A Familiar View",
+      "description": "Reached level 1 with all facilities in Norende.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/dd2248f84da3054b6cc0d9a04981f973298f32c1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/1cae8258b9a48850287db92431b4935026befe49.jpg",
+      "hidden": false,
+      "percent": "45.8",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_35": {
+      "name": "Welcome to Norende",
+      "description": "Reached level 11 with all facilities in Norende.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/2d8ebb5050536bd1d6930805caa4dfd22f3ec7dc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/40ef5db340d4c390dcf03a5116eaf0c8f7f6daa5.jpg",
+      "hidden": false,
+      "percent": "27.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_36": {
+      "name": "What’s in the Blue Box?",
+      "description": "Unlocked every locked chest.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/bb3e0b988b73496b2885810e5bde134fd81c79c2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/815cec1e7a46f417f278b4170d9ed98f2eeaddcd.jpg",
+      "hidden": false,
+      "percent": "7.2",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_37": {
+      "name": "Ahoy!",
+      "description": "Boarded the ghost ship.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/d2b74287df6a27edf67e35f90944f433a9fb45fe.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/3c1ceffbd1a4c83d8b5a092762ad099d60e417d7.jpg",
+      "hidden": true,
+      "percent": "37.2",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_38": {
+      "name": "Nation in the Sky",
+      "description": "Took command of Grandship.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/3a3be0d62eacba12c9a5b302247ce5a54f0cc37f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/cbebe1947bb6bf69ceab4525958e5a9828a9caa8.jpg",
+      "hidden": true,
+      "percent": "33.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_39": {
+      "name": "How Much to Make This Go Away?",
+      "description": "Used a total of at least 10,000 pg in battle with merchant abilities.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/43f3d3c93246aaabad6e101fabdbbd138ecaa01c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/a39ae4b66c9fb9fdc9bd04d70d27c5552d40d955.jpg",
+      "hidden": false,
+      "percent": "12.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_40": {
+      "name": "On Three! One, Two…",
+      "description": "Had every party member jump at the same time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/c00e808860ae0839e3f315c4408273943d2ef7ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/adbc5313886039df5d2940c0a73fadfdf2e6d90d.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_41": {
+      "name": "Full Throttle",
+      "description": "Used 7 BP in one turn with one party member.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/a6753be93a8bfdc1ff94dbf95e27e5565b9880c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/e9cb25587b2deacb41d345aae31645cd0707e8f6.jpg",
+      "hidden": false,
+      "percent": "18.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_42": {
+      "name": "Don’t Stop the Music",
+      "description": "Chained together four special move music tracks.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/b148846383dade5e3fce6457eb7775ae77b1a621.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/bb6b61618fe20abc96d564cdc49bc17d96509f07.jpg",
+      "hidden": false,
+      "percent": "42.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_43": {
+      "name": "9,999",
+      "description": "Dealt damage in excess of 9,999.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/0b5c8dd9fb0f619abdae130e4d98cd44f9cf8b1d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/a43956cecb4ee3057d0a9afb267df725d28e1c45.jpg",
+      "hidden": false,
+      "percent": "41.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_44": {
+      "name": "Dance Master",
+      "description": "Cleared all music tracks in Luxencheer Rhythm Catch.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/9439d59f582e6e47ba7087f999479c40c8654cdc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/4b00bc806adc53a01010921d6d72de15d3c95904.jpg",
+      "hidden": false,
+      "percent": "4.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_45": {
+      "name": "Professional Pilot",
+      "description": "Cleared every course in Ringabel’s Panic Cruise.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/cdfa8e487a95add6940dd39c64b0b2e955224af4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/127805471731f6ead10c0eee024db337897059ba.jpg",
+      "hidden": false,
+      "percent": "6.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_46": {
+      "name": "Risky Climb",
+      "description": "Defeated the dragon zombie and the guardian in Frostpeak Passage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/92e1e8a7e160fd9b1a32824fb5fdde618a2707da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/b6dd068e98d1b2c5534897dc65f06ff20fb7289d.jpg",
+      "hidden": false,
+      "percent": "22.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_47": {
+      "name": "Dragon Slayer",
+      "description": "Defeated every keystone dragon.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/58f5503e60bd84a58e5b24d9c4bb35793ac387ac.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/8a7bdbd8af021fb2979b9871c4c480513ed139be.jpg",
+      "hidden": true,
+      "percent": "24.2",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_48": {
+      "name": "Heroes of Light",
+      "description": "Defeated all of Eternia’s elite forces.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/d83e1fe0a78cd297f5f50c8b16cc22120a49eae9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/d43ce5a4d4011b43a95322122a11079d0c2e00b1.jpg",
+      "hidden": true,
+      "percent": "9.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_49": {
+      "name": "Encounter with the Unknown",
+      "description": "Encountered a nemesis from another world.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/cdc1e588fd54cbd12a0d19cd935bfcefeb1e5196.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/2d33edb49a8ca21c6733a73471052010ce14b8a4.jpg",
+      "hidden": true,
+      "percent": "19.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_50": {
+      "name": "Marvelous!",
+      "description": "Defeated the adventurer waiting in the depths of Dimension’s Hasp.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/14710bc48bfa2fd99b1e6d71e773a0f2f29e06a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2833580/54813dabc58c942da0a5f76b224a53bd8996ab4c.jpg",
+      "hidden": true,
+      "percent": "6.0",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

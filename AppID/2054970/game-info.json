@@ -1,0 +1,550 @@
+{
+  "appid": "2054970",
+  "name": "Dragon's Dogma 2",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
+  "achievements": {
+    "1": {
+      "name": "First Taste of Freedom",
+      "description": "Escaped the bonds of slavery.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/d8b6bfbea2c502f4b595b41d3cabb835c1df7394.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "94.6",
+      "group": "Base Game"
+    },
+    "2": {
+      "name": "Arisen",
+      "description": "Regained your memories of receiving the Arisen's charge.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/67532ad63f9e665fb005a9e94d26ba8786959b0c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "84.2",
+      "group": "Base Game"
+    },
+    "3": {
+      "name": "Seat of the Proxy",
+      "description": "Arrived in Vernworth.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/fce6124f01dd857c5e1a8cb77170fcd17dee545d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "76.7",
+      "group": "Base Game"
+    },
+    "4": {
+      "name": "Across the Border",
+      "description": "Passed through the gate at the border.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/e0e2aab300eb80f65166c61afc14b344b6dbab33.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "46.1",
+      "group": "Base Game"
+    },
+    "5": {
+      "name": "Dragon's Dogma 2",
+      "description": "Witnessed the unmoored world.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/0af56eabd0de206b85fceb830c1a994ffef1a75c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": true,
+      "percent": "22.5",
+      "group": "Base Game"
+    },
+    "6": {
+      "name": "Peace",
+      "description": "Became Sovran of Vernworth.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/670924457b37f8a6806df0756a18a0bcd9574186.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "12.9",
+      "group": "Base Game"
+    },
+    "7": {
+      "name": "I, Talos",
+      "description": "Helped the gigantus walk again.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/815f085ca4059eb54899b91bca60d5404e5b0551.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": true,
+      "percent": "12.9",
+      "group": "Base Game"
+    },
+    "8": {
+      "name": "Closure",
+      "description": "Experienced the end of the cycle. (Not available in Casual Mode)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/de4b7c10ff88e7fa5327156c4c4ce5d7c8a841c7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/8b2f049196091c2f18e59e553073ee110a41e8bd.jpg",
+      "hidden": false,
+      "percent": "18.4",
+      "group": "Base Game"
+    },
+    "9": {
+      "name": "Versatile",
+      "description": "Changed your vocation.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/3fd772818b6ff2e5402f24116b61e6054f3c72af.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "63.6",
+      "group": "Base Game"
+    },
+    "10": {
+      "name": "Duo Destinies",
+      "description": "Changed your vocation to mystic spearhand.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/831a4e1e28bbf38ca0475f722b271d3ce7e2d2b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "40.7",
+      "group": "Base Game"
+    },
+    "11": {
+      "name": "Trickster of the Trade",
+      "description": "Changed your vocation to trickster.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/fe621bf3ab2dc643ffa68e129636c5d752c147c3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "24.7",
+      "group": "Base Game"
+    },
+    "12": {
+      "name": "Arrows and Incantations",
+      "description": "Changed your vocation to magick archer.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/4911de91fbb1e628a60b3964cdf6b00bcbe10cc6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "28.5",
+      "group": "Base Game"
+    },
+    "13": {
+      "name": "Jack of All Trades, Master of...All Trades",
+      "description": "Changed your vocation to warfarer.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/57518c39c6acb0a164e7237831a58ede104cc2c4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "23.5",
+      "group": "Base Game"
+    },
+    "14": {
+      "name": "An In-Tents Adventure",
+      "description": "Went camping.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/eea8e5ef36237d943b969bce539f5a6a8b0ba8c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "74.8",
+      "group": "Base Game"
+    },
+    "15": {
+      "name": "A House? In This Economy?",
+      "description": "Purchased a dwelling of your own.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/301624b7e7dfea44e7bf84354f12ca54a898ffaa.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "55.1",
+      "group": "Base Game"
+    },
+    "16": {
+      "name": "One Speed Only",
+      "description": "Boarded an oxcart.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/cc49ad577eacc109391c660ed58ceb9f1158a240.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "65.7",
+      "group": "Base Game"
+    },
+    "17": {
+      "name": "The Savior",
+      "description": "Used a Wakestone to restore the dead to life.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/cea826b9a4c8c3ec354d22e570284dbdecfebcea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "45.6",
+      "group": "Base Game"
+    },
+    "18": {
+      "name": "Just a Stone's Throw Away",
+      "description": "Used a Ferrystone.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/74db14c48390d3ae2c32805acf81affd70b750ec.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "61.0",
+      "group": "Base Game"
+    },
+    "19": {
+      "name": "A Badge of Honor",
+      "description": "Acquired a pawn badge.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/f6e090c3a6a02cda519f0f2a4d8721f1a78a97c2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "18.9",
+      "group": "Base Game"
+    },
+    "20": {
+      "name": "Gigantus, I Hardly Knew Ye",
+      "description": "Defeated the gigantus in a short span of time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/37ca1039d5c0f50beb3fb75665ed98a0daa806f6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9c54790e3f2460a854f69b24baaec834a9ee066e.jpg",
+      "hidden": false,
+      "percent": "10.4",
+      "group": "Base Game"
+    },
+    "21": {
+      "name": "Full Marks",
+      "description": "Found a solution to every conundrum posed by the goddess of riddles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/49604ea8d56fbe2ce564e771efc006fbc0ed2b34.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/c243bf4dafb67ca742fa5964487c641b36aff88d.jpg",
+      "hidden": false,
+      "percent": "13.5",
+      "group": "Base Game"
+    },
+    "22": {
+      "name": "Off with Its Head!",
+      "description": "Decapitated a medusa.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/63caf516121513f946c03d12d9a38fb36bf94e76.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9c54790e3f2460a854f69b24baaec834a9ee066e.jpg",
+      "hidden": false,
+      "percent": "13.9",
+      "group": "Base Game"
+    },
+    "23": {
+      "name": "Master of the Maisters",
+      "description": "Acquired every maister's teaching.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/f81a6e88d17343787f4bc35578909f5ee612c080.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/c243bf4dafb67ca742fa5964487c641b36aff88d.jpg",
+      "hidden": false,
+      "percent": "6.7",
+      "group": "Base Game"
+    },
+    "24": {
+      "name": "The Specialist",
+      "description": "Reached the maximum rank in a vocation.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/7897657f4723760988cfe0b347a1ca6dce202306.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "45.5",
+      "group": "Base Game"
+    },
+    "25": {
+      "name": "A Pawn of Many Talents",
+      "description": "Taught your pawn a specialization.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/70dfdb5ea086a82bfeaab3b7ba1066c5ccaaf49f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "46.5",
+      "group": "Base Game"
+    },
+    "26": {
+      "name": "Wish upon the Rift",
+      "description": "Set a pawn quest.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/ca5bb6477abecd02b97be8eb1585f2259c871412.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "47.0",
+      "group": "Base Game"
+    },
+    "27": {
+      "name": "Myrmecoleon Delights",
+      "description": "Entered the rose chateau.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/179831dabbbc836240d879c3e0f0577579bb6892.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "55.7",
+      "group": "Base Game"
+    },
+    "28": {
+      "name": "The Collector",
+      "description": "Collected 80 Seeker's Tokens.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/4783867055108df85989ad91438ffc384ad1cbc0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9c54790e3f2460a854f69b24baaec834a9ee066e.jpg",
+      "hidden": false,
+      "percent": "8.5",
+      "group": "Base Game"
+    },
+    "29": {
+      "name": "The Philanthropist",
+      "description": "Earned the affections of 50 people.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/19605037186a177c4a10a3e98f89ffd31b656f42.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "8.1",
+      "group": "Base Game"
+    },
+    "30": {
+      "name": "Affinity and Beyond",
+      "description": "Raised a person's affinity to the maximum.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9f0a5693684798ee5615ff6666e7102adbac7355.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "45.4",
+      "group": "Base Game"
+    },
+    "31": {
+      "name": "Dragon Forged",
+      "description": "Strengthened a weapon in wyrmfire.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/6446a625d81c55fdfa8c03ffd699df5559cc2ecc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "21.5",
+      "group": "Base Game"
+    },
+    "32": {
+      "name": "The Guardian",
+      "description": "Led the people to safety in the unmoored world.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/2d568e4f10da9e8132afcf004f1ef0c9106d01c0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/8b2f049196091c2f18e59e553073ee110a41e8bd.jpg",
+      "hidden": true,
+      "percent": "15.3",
+      "group": "Base Game"
+    },
+    "33": {
+      "name": "The Hero",
+      "description": "Overcame all the trials of the unmoored world.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/961eb12f26c65977f49bc3339ad924c0553093b4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/8b2f049196091c2f18e59e553073ee110a41e8bd.jpg",
+      "hidden": true,
+      "percent": "14.6",
+      "group": "Base Game"
+    },
+    "34": {
+      "name": "This'll Cure What Ails Ye",
+      "description": "Soaked in the hot spring.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/1f1092ccb581ac3b0537fc4cdda49f1e150a4aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "29.4",
+      "group": "Base Game"
+    },
+    "35": {
+      "name": "Cyclops Abridged",
+      "description": "Crossed a cyclopean bridge.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/4368f57d54ee0bb6b8eaf26f4025c04c538ecfd3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9c54790e3f2460a854f69b24baaec834a9ee066e.jpg",
+      "hidden": false,
+      "percent": "11.5",
+      "group": "Base Game"
+    },
+    "36": {
+      "name": "Harpy Joyride",
+      "description": "Summoned a harpy, grabbed hold, and took flight.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/c8195be7d2bb4face6c7ed45f0bc5b73d56aaad1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "9.4",
+      "group": "Base Game"
+    },
+    "37": {
+      "name": "Quit Playing Dead",
+      "description": "Revived two pawns simultaneously.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/b70fb90b77958c7e37d8461e1f25c54a5654bc67.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "59.8",
+      "group": "Base Game"
+    },
+    "38": {
+      "name": "Dragon's Dogma",
+      "description": "Obtained Dragon's Dogma.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/1563812616b88f6ad88e23e1802880ff04845e76.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    },
+    "39": {
+      "name": "An Eye for an Eye",
+      "description": "Petrified a medusa.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/4d8411af17f7f00742d9595cbf0d725346ad5b7f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/8b2f049196091c2f18e59e553073ee110a41e8bd.jpg",
+      "hidden": false,
+      "percent": "4.2",
+      "group": "Base Game"
+    },
+    "40": {
+      "name": "Getting a Head",
+      "description": "Acquired a preserved medusa head.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/326953b76883beef91e4c3a252469829e467866d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/8b2f049196091c2f18e59e553073ee110a41e8bd.jpg",
+      "hidden": false,
+      "percent": "8.1",
+      "group": "Base Game"
+    },
+    "41": {
+      "name": "The Barbecue-Maister",
+      "description": "Grilled every type of meat during the night and day.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/cfc9260c1278c9ae0df1319f82980ead6b86cf9c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "4.8",
+      "group": "Base Game"
+    },
+    "42": {
+      "name": "Nobles' Night Out",
+      "description": "Attended a palace masquerade in formal raiment.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/a217af141dfbed605e58d8e6d7488d3e6e6bb1dd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "47.5",
+      "group": "Base Game"
+    },
+    "43": {
+      "name": "Thought I'd Lost You",
+      "description": "Restored the dead to life at a morgue or charnel house.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/72e34e01494c86653b5fb359cf4a8bcd31061788.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "16.9",
+      "group": "Base Game"
+    },
+    "44": {
+      "name": "Reaper's Scorn",
+      "description": "Accomplished a miracle for several people all at once.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/4fa9771d1dfc35d6d384e4b5b24a0571ce8413a1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/8b2f049196091c2f18e59e553073ee110a41e8bd.jpg",
+      "hidden": false,
+      "percent": "4.7",
+      "group": "Base Game"
+    },
+    "45": {
+      "name": "Before Dawn Breaks",
+      "description": "Defeated the headless horseman.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/737f80232be7050eda583b2bc34867a09f00ed3e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9c54790e3f2460a854f69b24baaec834a9ee066e.jpg",
+      "hidden": false,
+      "percent": "24.6",
+      "group": "Base Game"
+    },
+    "46": {
+      "name": "The Tourist",
+      "description": "Discovered 50 dungeons.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/1e0dc75a1e0aa030b537291f15bcc5925eba1c2d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "12.0",
+      "group": "Base Game"
+    },
+    "47": {
+      "name": "Are We There Yet?",
+      "description": "Boarded the phantom oxcart.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/f298893741bd5f1ac1eab6159ff96ab27163def3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": true,
+      "percent": "17.5",
+      "group": "Base Game"
+    },
+    "48": {
+      "name": "The Regriffining",
+      "description": "Took flight on griffin wing a second time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/30f99e22f59c37b338cada930d5b936fd0661ea4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "22.5",
+      "group": "Base Game"
+    },
+    "49": {
+      "name": "Back Where It All Began",
+      "description": "Returned to Agamen Volcanic Island.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/2d52e9c2c8a6e1cd9e12e0a6487320dc23d8a9d7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "39.0",
+      "group": "Base Game"
+    },
+    "50": {
+      "name": "Plenty Arisen to Go Round",
+      "description": "Witnessed a brawl break out in your dwelling among your admirers.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/01833715162035fd6aecdc9e9a5b88dcff744369.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": true,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "51": {
+      "name": "Roost of the Dragon",
+      "description": "Reached Dragonsbreath Tower.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/b15db869aa7a6b221322dd894cd779df2a967fb4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "29.2",
+      "group": "Base Game"
+    },
+    "52": {
+      "name": "Hope You Brought a Lantern",
+      "description": "Reached Drabnir's Grotto.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/1b950e20b12df90137acc4d857542d9916c30ce0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "32.8",
+      "group": "Base Game"
+    },
+    "53": {
+      "name": "To the Victor Go the Spoils",
+      "description": "Reclaimed your items from the scavenger who stole them from you.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/4c92468f5df2eee212671acd466e034bccb8d1c5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/db690ee2c185d7a20bdcb7a79081bc6e5bad0fd6.jpg",
+      "hidden": false,
+      "percent": "19.7",
+      "group": "Base Game"
+    },
+    "54": {
+      "name": "I'm In",
+      "description": "Used illicit means to pass through the gate at the border.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/5c5c3d9a43d1c77492b6a9f8f7adc128ce046efe.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9c54790e3f2460a854f69b24baaec834a9ee066e.jpg",
+      "hidden": true,
+      "percent": "15.7",
+      "group": "Base Game"
+    },
+    "55": {
+      "name": "The Forgotten North",
+      "description": "Arrived in Norgan.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/38d3cf867cc1d816df4c5e26cda10cb748c230b8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/cbbc5c5b9f266de09b1723bf4b939cc5f33b5c94.jpg",
+      "hidden": false,
+      "percent": "8.4",
+      "group": "Base Game"
+    },
+    "56": {
+      "name": "Dogma Defied",
+      "description": "Reached the end of the Final Proving Ground without recovering your loss gauge.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/e5480e4d3147e62fa33b0bac572cb3c183e68e3a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/1e8a382046406261344c0516c0599803306e6dbc.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Base Game"
+    },
+    "57": {
+      "name": "Dogma Defended",
+      "description": "Heeded the request of Norgan's guardian.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/f73a45653008d60e1e0fa7b788882512c4ffb246.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/2a31c8b1cf81660beb428d9a0e4078f0a3941cb4.jpg",
+      "hidden": false,
+      "percent": "4.4",
+      "group": "Base Game"
+    },
+    "58": {
+      "name": "Strike!",
+      "description": "Broke through five vile eye barriers at once.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/622189a1c911b9188379cd45e3725fc49c059599.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/cbbc5c5b9f266de09b1723bf4b939cc5f33b5c94.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "59": {
+      "name": "Reunited",
+      "description": "Granted Eir's wish.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/e3c64285aeb6bf2249a92516ebe628bf285a0bb9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/f5d0e5825fe4f2442dfcca7a4cf7bee7ce99bf8a.jpg",
+      "hidden": false,
+      "percent": "4.7",
+      "group": "Base Game"
+    },
+    "60": {
+      "name": "Abominable Snowstash",
+      "description": "Reclaimed stolen items from the snowfoot's den.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/9665a146ef860935b919937b332bce2127d9e710.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2054970/09013bfc62f631b4fd256c31e30512f872eec818.jpg",
+      "hidden": false,
+      "percent": "2.2",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}
