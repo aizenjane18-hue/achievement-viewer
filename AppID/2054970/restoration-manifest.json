@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "appId": "2054970",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Steam RUNE",
+      "relativePath": "win64_save\\data00-1.bin",
+      "sourcePath": "%PUBLIC%\\Documents\\Steam\\RUNE\\2054970\\remote\\win64_save\\data00-1.bin",
+      "repoPath": "AppID/2054970/save/win64_save/data00-1.bin",
+      "size": 197820,
+      "sha256": "88DBCD304AF7D2CA5D9ADC8BEFFA0E79927C92647502524E82A9777DFFB9FE0B"
+    },
+    {
+      "rootKey": "Steam RUNE",
+      "relativePath": "win64_save\\data000.bin",
+      "sourcePath": "%PUBLIC%\\Documents\\Steam\\RUNE\\2054970\\remote\\win64_save\\data000.bin",
+      "repoPath": "AppID/2054970/save/win64_save/data000.bin",
+      "size": 197820,
+      "sha256": "287E75C5FA875E558B020B4DD6EF73A89A1811B5F25F8B50595B393F14246078"
+    },
+    {
+      "rootKey": "Steam RUNE",
+      "relativePath": "win64_save\\data001slot.bin",
+      "sourcePath": "%PUBLIC%\\Documents\\Steam\\RUNE\\2054970\\remote\\win64_save\\data001slot.bin",
+      "repoPath": "AppID/2054970/save/win64_save/data001slot.bin",
+      "size": 197820,
+      "sha256": "3F8035FA1356320456B711AC8E2FB70E4BFC15EC160EE22A3CCC38DAF2B3FA53"
+    },
+    {
+      "rootKey": "Steam RUNE",
+      "relativePath": "win64_save\\data004slot.bin",
+      "sourcePath": "%PUBLIC%\\Documents\\Steam\\RUNE\\2054970\\remote\\win64_save\\data004slot.bin",
+      "repoPath": "AppID/2054970/save/win64_save/data004slot.bin",
+      "size": 197820,
+      "sha256": "3E5AD4E718EAC385EEA6F18763AD6469EC67BE3DE42F25F7F15980B35C97FAED"
+    }
+  ],
+  "repositoryFolder": "AppID/2054970"
+}
