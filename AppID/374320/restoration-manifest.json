@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "374320",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "0110000110f2e4a3\\DS30000.sl2",
+      "sourcePath": "%APPDATA%\\DarkSoulsIII\\0110000110f2e4a3\\DS30000.sl2",
+      "repoPath": "AppID/374320/save/native-appdata-roaming/0110000110f2e4a3/DS30000.sl2",
+      "size": 9307472,
+      "sha256": "FEFA7F07BC49CF9E6D7DA13989AF5AC53E41F6A6743167CCF7B93C52035B804C"
+    }
+  ],
+  "repositoryFolder": "AppID/374320"
+}
