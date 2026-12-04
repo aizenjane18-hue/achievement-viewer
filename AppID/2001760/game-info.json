@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/813fc92d9fef9df6b96e331aa30e52b7427a4ba8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/6038a4ef281d38c3e427c201628e786154d24397.jpg",
       "hidden": true,
-      "percent": "7.4",
+      "percent": "7.5",
       "group": "Base Game"
     },
     "ACH_THE_END_OF_REINCARNATION": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/fea51be1415dd630411884d897be63ce1a4c5c34.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/75b7c580213de28660a1241817120ea86d23d665.jpg",
       "hidden": false,
-      "percent": "13.5",
+      "percent": "13.6",
       "group": "Base Game"
     },
     "ACH_PLANT_COLLECTOR": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/93c5d02e9c49b39764fce3ef51473e65ad0a48b9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/2a76e4e892c86c3b9c5a7136a6ad4a579caaa146.jpg",
       "hidden": true,
-      "percent": "57.3",
+      "percent": "57.4",
       "group": "Base Game"
     },
     "ACH_PURIFIER": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/688b0b902c23a830408429e2077b1bcf01799ec2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5003b339ba523330bc93947c4bb0e2b0d3a109bf.jpg",
       "hidden": true,
-      "percent": "44.8",
+      "percent": "44.9",
       "group": "Base Game"
     },
     "ACH_NUSHI_KUMA": {

@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/299b768c5b6e64b62f5583e640fc313727878787.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": true,
-      "percent": "36.3",
+      "percent": "36.4",
       "group": "Base Game"
     },
     "ACH_ABILITY_DASH": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/08fff43e37691c9a97166e9036e1e9fa53101306.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": true,
-      "percent": "52.0",
+      "percent": "52.1",
       "group": "Base Game"
     },
     "ACH_RELIC_LANTERN": {

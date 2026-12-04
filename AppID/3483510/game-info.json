@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/b4efed728f1e2058a899858cebbf4df8658617df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/255a9554b5d0ad5eaa8cbc459a4cf83a8be9eff3.jpg",
       "hidden": true,
-      "percent": "81.9",
+      "percent": "81.8",
       "group": "Base Game"
     },
     "ACH_EVENT_SCENE_3": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/19115269eec40ecb6afc8d5fc1511544673345e5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/9b2653596c4a8e9713d87b1788277866acc7fe77.jpg",
       "hidden": true,
-      "percent": "45.1",
+      "percent": "45.0",
       "group": "Base Game"
     },
     "ACH_ALL_FAIRY_ABILITIES_1": {
@@ -369,7 +369,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/216f7f185ed90d8c20443ba2854c439f858cd7f9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/15ddd3ad05c6efebc6e48a0e2c5349c31e1236f8.jpg",
       "hidden": true,
-      "percent": "61.7",
+      "percent": "61.6",
       "group": "Base Game"
     },
     "ACH_BARRELS_BROKEN": {
