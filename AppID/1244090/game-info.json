@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/4f56beb2d6a53f58484522c853f919f96bde163f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/4a76607269126ccafe04ecade3eb8157f8bea106.jpg",
       "hidden": true,
-      "percent": "66.2",
+      "percent": "66.1",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_3": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/35e25ffbc87a5f4dee0ac382fa167ebb646fac76.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/cab986ea21b18db78ae91ea2d5c12d5fe109debb.jpg",
       "hidden": false,
-      "percent": "14.7",
+      "percent": "14.6",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_31": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/d141651289f330e9c44a0d5d6f00c4e5e328329f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0ac0a7489b4d148bccab2453aa0a3eb5abfa4319.jpg",
       "hidden": false,
-      "percent": "41.1",
+      "percent": "41.2",
       "group": "Dawn of Equinox"
     },
     "SOS_ACHIEVEMENT_45": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/fce16a9565947437999629aaa1f86db7ffdf809c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/3976955848f9e9ca1bb5e98a6c1c9e8252056c02.jpg",
       "hidden": true,
-      "percent": "4.8",
+      "percent": "4.9",
       "group": "Throes of the Watchmaker"
     },
     "SOS_ACHIEVEMENT_54": {

@@ -1,7 +1,7 @@
 {
   "appid": "2455640",
   "name": "Romancing SaGa 2: Revenge of the Seven",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455640/header.jpg?t=1777013886",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455640/header.jpg?t=1796386400",
   "achievements": {
     "TRTrophyComplete": {
       "name": "Imperial Dynasty",
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/5db9399dbeccc80cb5d1168803d7ccb1253debc5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/927f10531965799f0d4e955b43969b3928c6ea6e.jpg",
       "hidden": true,
-      "percent": "66.2",
+      "percent": "66.3",
       "group": "Base Game"
     },
     "TRAntsOutbreak": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/3f1b1db2fd878eb6ed2454472d0866ba92ce5948.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e64f8dd52371bed4aa07cef243b56873173773be.jpg",
       "hidden": false,
-      "percent": "54.5",
+      "percent": "54.6",
       "group": "Base Game"
     },
     "TRClassesFellow3": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e959869f902a2f5492b01df9735a486aa85a81b3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c288dbe4e76eef2e042d8019db1f376037ceebf2.jpg",
       "hidden": false,
-      "percent": "75.4",
+      "percent": "75.5",
       "group": "Base Game"
     },
     "TRBattleFormation2": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/27fd26f37df4f8592aaffe171c2b89b49c7e8c5f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/dd75534a250a56cdff5214d00c03694175171065.jpg",
       "hidden": false,
-      "percent": "94.9",
+      "percent": "95.0",
       "group": "Base Game"
     },
     "TRInspiration2": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/74d28b12bd98c789d5d2ea21aab25c9d217634ab.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/49b7f1b51703fc8cbbe04cd7ccd6a05c7f2a11f9.jpg",
       "hidden": false,
-      "percent": "83.3",
+      "percent": "83.4",
       "group": "Base Game"
     },
     "TRCityDevelopment3": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e8a371e25a789ff870f08c6645bdf3bbcc2f1512.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/5fb1fcee468722fdb809b24afb493627e351454a.jpg",
       "hidden": false,
-      "percent": "36.0",
+      "percent": "36.1",
       "group": "Base Game"
     },
     "TRManySevenHeroesTruth": {

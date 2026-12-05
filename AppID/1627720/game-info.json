@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/cfddf5a5ae3b7f0d1050ace45245af746ff39225.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/492687aed53ea01cfe9f6d2e71b11d6a5652aa72.jpg",
       "hidden": true,
-      "percent": "27.4",
+      "percent": "27.3",
       "group": "Base Game"
     },
     "LOP_105": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/ff343db9c747eaf71a82eeeeca34c64041edfb44.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
       "hidden": false,
-      "percent": "64.5",
+      "percent": "64.4",
       "group": "Base Game"
     },
     "LOP_121": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/68eb0908c0a53667cd6ba8266d4dae118dda3331.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
       "hidden": true,
-      "percent": "75.5",
+      "percent": "75.4",
       "group": "Base Game"
     },
     "LOP_126": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/b05953f12c089c9569e437280e13f8e7152c5966.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
       "hidden": true,
-      "percent": "49.6",
+      "percent": "49.5",
       "group": "Base Game"
     },
     "LOP_132": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/0dc3f66dbb6ab901b5e05399c12b9234ea396036.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
       "hidden": false,
-      "percent": "25.8",
+      "percent": "25.7",
       "group": "Base Game"
     },
     "LOP_139": {
