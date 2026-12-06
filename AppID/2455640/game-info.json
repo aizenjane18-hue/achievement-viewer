@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c66f61cd560bf4e2b4dd60097c0b331cb22e9b6e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e41eac6629f129988bb397c20f8fdf5ccea97274.jpg",
       "hidden": true,
-      "percent": "43.7",
+      "percent": "43.8",
       "group": "Base Game"
     },
     "TRClearHard": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/4f75fabf8df9d9424e9208a47d81131a62fdb724.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/046dd687e35acaf5d1dd250d861a0860711bc470.jpg",
       "hidden": false,
-      "percent": "19.5",
+      "percent": "19.6",
       "group": "Base Game"
     },
     "TRClearRomancing": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/3f1b1db2fd878eb6ed2454472d0866ba92ce5948.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e64f8dd52371bed4aa07cef243b56873173773be.jpg",
       "hidden": false,
-      "percent": "54.6",
+      "percent": "54.5",
       "group": "Base Game"
     },
     "TRClassesFellow3": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e959869f902a2f5492b01df9735a486aa85a81b3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c288dbe4e76eef2e042d8019db1f376037ceebf2.jpg",
       "hidden": false,
-      "percent": "75.5",
+      "percent": "75.4",
       "group": "Base Game"
     },
     "TRBattleFormation2": {

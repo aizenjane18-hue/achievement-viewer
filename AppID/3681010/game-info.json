@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/f61201c0f21a27434347ae61c6cade0e47c14ea3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": false,
-      "percent": "85.4",
+      "percent": "85.5",
       "group": "Base Game"
     },
     "ACH_003": {
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/772a255b9caa5b20133679a995c772805bba798b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": false,
-      "percent": "55.0",
+      "percent": "54.9",
       "group": "Base Game"
     },
     "ACH_004": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/dab15f9481f31113286097d30b7b582fff33ea4e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": false,
-      "percent": "66.1",
+      "percent": "66.0",
       "group": "Base Game"
     },
     "ACH_031": {
@@ -450,7 +450,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/b51ca039372fae8fb58232edcea05b6747e1fb82.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": true,
-      "percent": "29.2",
+      "percent": "29.1",
       "group": "Base Game"
     },
     "ACH_050": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/d810a054105350bd0da8a74e1ed1bb5c7263562d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "20.0",
+      "percent": "19.9",
       "group": "Hell Rising"
     },
     "ACH_054": {
@@ -495,7 +495,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/a3be8d0944b623d970aacf08c829c077d0926b18.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "22.8",
+      "percent": "22.7",
       "group": "Hell Rising"
     },
     "ACH_055": {
@@ -504,7 +504,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/fa7754756864ea53b1ada90c21d78512f0bd3426.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": false,
-      "percent": "14.6",
+      "percent": "14.5",
       "group": "Hell Rising"
     },
     "ACH_056": {
@@ -513,7 +513,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/cdfe05fdbcf0c44a44742eb510f7201d7608d412.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": false,
-      "percent": "11.8",
+      "percent": "11.7",
       "group": "Hell Rising"
     },
     "ACH_057": {
