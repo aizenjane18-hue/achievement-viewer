@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/03b329fd5207bd0242d90ce1dd2112945ef8c3e6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e0144eaf4ef9f2dde9b45482b084b10d1a66aabe.jpg",
       "hidden": true,
-      "percent": "58.5",
+      "percent": "58.6",
       "group": "Base Game"
     },
     "TRLastEmperor": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/23aaae93efe9f95a25bb123481f10cc5bb137ea4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/24cb8a380277f0eef95a6f4f06fe3a4b488f5962.jpg",
       "hidden": true,
-      "percent": "47.0",
+      "percent": "47.1",
       "group": "Base Game"
     },
     "TRDefeatBokhohn": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/6f740ee22d45d757df49ced37ecd90d75ce93527.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/7dc877655d4455b4d0329e1c6294359d0fe2be4f.jpg",
       "hidden": false,
-      "percent": "63.8",
+      "percent": "63.9",
       "group": "Base Game"
     },
     "TRWitchcraftResearcher": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/3f1b1db2fd878eb6ed2454472d0866ba92ce5948.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e64f8dd52371bed4aa07cef243b56873173773be.jpg",
       "hidden": false,
-      "percent": "54.5",
+      "percent": "54.6",
       "group": "Base Game"
     },
     "TRClassesFellow3": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e959869f902a2f5492b01df9735a486aa85a81b3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c288dbe4e76eef2e042d8019db1f376037ceebf2.jpg",
       "hidden": false,
-      "percent": "75.4",
+      "percent": "75.5",
       "group": "Base Game"
     },
     "TRBattleFormation2": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/d7a45d1417fda3d23ccea740f455e945cc3fa5fa.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/31312a121898b06fb07e744988794c012d823ce1.jpg",
       "hidden": false,
-      "percent": "42.3",
+      "percent": "42.4",
       "group": "Base Game"
     },
     "TRManyRegionalManagement": {

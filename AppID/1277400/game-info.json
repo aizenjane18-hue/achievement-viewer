@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/b618c50ca0a4597b8c293231b3c6a60a294286f5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/5620266dde8bc1722f879e84b0924c64bd4e68e4.jpg",
       "hidden": true,
-      "percent": "63.1",
+      "percent": "63.0",
       "group": "Base Game"
     },
     "MEDAL_ID_STORY_002": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/53fb809dc62057cf7d51df4162216f88141767cd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/90e1939bdbffad1c242e2ad889e4e3da2b604434.jpg",
       "hidden": true,
-      "percent": "45.7",
+      "percent": "45.6",
       "group": "Base Game"
     },
     "MEDAL_ID_STORY_005": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/ce2a2a3041f1754059adf947203798e95c7fa599.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/3a62d8b7a0ce9bf67d17a44c056249137007ccb5.jpg",
       "hidden": false,
-      "percent": "76.3",
+      "percent": "76.2",
       "group": "Base Game"
     },
     "MEDAL_ID_BATTLE_001": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/db09f67d7b8b03d66ad7d8cd875901c91a1cd28a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/cc5f0a3c4e20b0f83e90468d7a90dd563515a3c8.jpg",
       "hidden": false,
-      "percent": "60.2",
+      "percent": "60.1",
       "group": "Base Game"
     },
     "MEDAL_ID_BATTLE_004": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/11ab52a573edff9fb227daeefc5108789c567beb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/e701de96bb3fa972624aa0a2f53745949ecfe333.jpg",
       "hidden": false,
-      "percent": "70.9",
+      "percent": "70.8",
       "group": "Base Game"
     },
     "MEDAL_ID_BATTLE_006": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/55df97c4a14626b60f9a6a190fe4ca0e4ca2e1ad.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/711c4c7b34f7a879d9a4af1e11c31bfe13f0a5d8.jpg",
       "hidden": true,
-      "percent": "27.5",
+      "percent": "27.4",
       "group": "Base Game"
     },
     "MEDAL_ID_BATTLE_007": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/48fab973cb57ad38099930f8456cc3d4f627d257.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/f60533b4f96148ecfa93d7f48756bdbd06c9ed91.jpg",
       "hidden": true,
-      "percent": "22.0",
+      "percent": "21.9",
       "group": "Base Game"
     },
     "MEDAL_ID_BUDDY_002": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/8f6c9c5552f23e6cd891f3af34f04f7a879f04fa.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/aebb24ee360124317ccbe85774d738159ddd5628.jpg",
       "hidden": false,
-      "percent": "40.7",
+      "percent": "40.6",
       "group": "Base Game"
     },
     "MEDAL_ID_COLLECTION_000": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/b9080f01dd6eb75672a349d2320a4d36391c86ed.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/3dadf5d6c76200a93d6728ee2ce850f9fb5ae2f1.jpg",
       "hidden": false,
-      "percent": "46.2",
+      "percent": "46.1",
       "group": "Base Game"
     },
     "MEDAL_ID_COLLECTION_013": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/9d7b5a4368df06412919c533cfdfe3857bd7bb5a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/2e0222b3b25c7786e71c30b53d57eb1468438b45.jpg",
       "hidden": false,
-      "percent": "37.8",
+      "percent": "37.7",
       "group": "Base Game"
     },
     "MEDAL_ID_COLLECTION_017": {
