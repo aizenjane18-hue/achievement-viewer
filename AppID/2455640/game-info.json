@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/4ef187eda12bb1bf0740a946fb66fd840bf9ac6d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c867434e81c1ba41c8d78bd8de27e323db1d259e.jpg",
       "hidden": true,
-      "percent": "49.7",
+      "percent": "49.8",
       "group": "Base Game"
     },
     "TRRealQueen": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e1efa4938684d5242e7ca6329dfc0c96805ee402.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/b2f4c064f98c08b99b69b641d15d60808b7f63f5.jpg",
       "hidden": true,
-      "percent": "47.8",
+      "percent": "47.9",
       "group": "Base Game"
     },
     "TRDefeatRocbouquet": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/b945b13d4069a2b68ff9c5a6172530d7d191e678.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/de8e8fb936f3f1c0d758a5175c582f8fc500ed12.jpg",
       "hidden": true,
-      "percent": "51.1",
+      "percent": "51.2",
       "group": "Base Game"
     },
     "TRDefeatWagnas": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/aa168a7b6f4504f6dfec2b460f9c3acc49a1038c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/0b7306f735ad7b35c3f77f724d1b86e40d4459c3.jpg",
       "hidden": true,
-      "percent": "48.9",
+      "percent": "49.0",
       "group": "Base Game"
     },
     "TRDereatSubier": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/f4faea644a7281d3ba1977e60ce0903991f3bf81.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/ba2003780f12cca57e8bd7b9cb1447be31ea1b65.jpg",
       "hidden": true,
-      "percent": "49.3",
+      "percent": "49.4",
       "group": "Base Game"
     },
     "TRHeroicTale": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/25ed31cc865e847132b4d80975f616ac5258bd07.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/ee140eb24e00d7c3f355cb077daf648008756c7a.jpg",
       "hidden": true,
-      "percent": "45.9",
+      "percent": "46.0",
       "group": "Base Game"
     },
     "TRDefeatDreadQueen": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/74fe2c1e7df1b845c684b19431cd38d4a53f9fe1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/0dec93e4ceb0bc53b49d9a4ef44b491c5b8e51cb.jpg",
       "hidden": false,
-      "percent": "67.1",
+      "percent": "67.2",
       "group": "Base Game"
     },
     "TRSyntheticMagic": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/31f793cd61d3da516426dfce364c12e1b8cc3a05.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/a207478db5fc781bbcd8786b5c0dcd8f03c3d8e4.jpg",
       "hidden": false,
-      "percent": "56.9",
+      "percent": "57.0",
       "group": "Base Game"
     },
     "TRAbilityInheritance3": {
@@ -360,7 +360,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/f5df21f65deca45182c476ddb77ecc76a5b754db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/465b1731f85a35d9166dea1bc3bf23c052777856.jpg",
       "hidden": false,
-      "percent": "63.2",
+      "percent": "63.3",
       "group": "Base Game"
     },
     "TRInspiration3": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/62b6ec0abd79469d487cfdbdd0941b60932c7408.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/2e8672b8c2b7e818474d7b9aba2768c5b5a3f088.jpg",
       "hidden": false,
-      "percent": "32.5",
+      "percent": "32.6",
       "group": "Base Game"
     },
     "TRRomaSaGa2Expert": {

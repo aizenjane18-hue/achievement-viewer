@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/20d5b106a49a87b7921e5642ac4a2790c1342097.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/0f688bd26cb787737960eab56f3027ced541119a.jpg",
       "hidden": false,
-      "percent": "46.4",
+      "percent": "46.5",
       "group": "Base Game"
     },
     "009": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/a2a6396e9d4977528e70a82a7a0089f97d31d904.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/8d6dd07d387cba73d134123c2e7fd5e4628f91df.jpg",
       "hidden": true,
-      "percent": "63.5",
+      "percent": "63.6",
       "group": "Base Game"
     },
     "021": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/14f3b76a7f4e1f30281edbdae843616c2d94bc85.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/35dbbeac7dcdaa59dd3eab1bf0b07903c7998df8.jpg",
       "hidden": false,
-      "percent": "41.0",
+      "percent": "41.1",
       "group": "Base Game"
     },
     "034": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/b42adf90f2bcbfa7f8135d1eeb247fa93e891277.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/7bb941f90a64dde7fb90f1ed53a822c475eaf339.jpg",
       "hidden": false,
-      "percent": "14.1",
+      "percent": "14.2",
       "group": "Base Game"
     },
     "041": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/d9a143ee9c268a33cb210188a94a79145b4bb33c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/70d9b6a153306bbdc58ad7663a6b73876f0a5999.jpg",
       "hidden": false,
-      "percent": "37.1",
+      "percent": "37.2",
       "group": "Base Game"
     },
     "047": {
