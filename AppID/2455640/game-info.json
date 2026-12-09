@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/adf0f8348e9f8c60f42534cc5793c90e8f0f9c5c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e52f7d0a99eb6e0e1c71636ad28be99f134ad0b9.jpg",
       "hidden": true,
-      "percent": "82.9",
+      "percent": "83.0",
       "group": "Base Game"
     },
     "TRCatHelp": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c2b50dc149d3184fe47fdbc1b0b580799a56d6ee.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e6c5cd6f91e5cbe90274c624abc1f53ebfb751ba.jpg",
       "hidden": true,
-      "percent": "47.7",
+      "percent": "47.8",
       "group": "Base Game"
     },
     "TRDefeatKzinssie": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/06a681985d3ad421c620958b08206553992adf86.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c7b396447a57db17561c18b0611d287ab5cb0507.jpg",
       "hidden": true,
-      "percent": "56.1",
+      "percent": "56.2",
       "group": "Base Game"
     },
     "TRDefeatDantarg": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/2aac1148eb31a6f02c7e33034539053a6c807407.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/336365f1261b26b685c50495332fb8b51f024ebe.jpg",
       "hidden": true,
-      "percent": "61.0",
+      "percent": "61.1",
       "group": "Base Game"
     },
     "TRDefeatNoel": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/be9c80a14b05a145ef7eacede3418d855c2212f5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/717c8918628243f57134f988b7cc454d32acfe63.jpg",
       "hidden": false,
-      "percent": "22.0",
+      "percent": "22.1",
       "group": "Base Game"
     },
     "TREquipmentDevelopment": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/0a750913fe51938f24d735d49f49b05d2f6b0fb6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/d91f2777919c03e6fd814a65a95ab9fe6f7a92a3.jpg",
       "hidden": false,
-      "percent": "29.3",
+      "percent": "29.4",
       "group": "Base Game"
     },
     "TRJuniorMagician": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/35898670f81ae9b6c3757968f045f9b249d25500.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/9850d7375e7c47637fcf71398c43184dde14e5a9.jpg",
       "hidden": false,
-      "percent": "49.7",
+      "percent": "49.8",
       "group": "Base Game"
     },
     "TRClassesFellow": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/2cb1578c746399d4c0ea7920b9f1d3a606ab4adf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/16d7fde494cb9df649feb443202fbe39c28cabb7.jpg",
       "hidden": false,
-      "percent": "42.8",
+      "percent": "42.9",
       "group": "Base Game"
     },
     "TRGetAbillity3": {

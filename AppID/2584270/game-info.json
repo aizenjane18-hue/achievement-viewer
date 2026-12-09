@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/39fd439858b87ddc4145ffdc5f9337da64fef5c6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/2a4ce88ff63414442e955cb691b796e7efb2c85a.jpg",
       "hidden": true,
-      "percent": "57.9",
+      "percent": "58.0",
       "group": "Base Game"
     },
     "022": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/06c73aeb72e3eecb84543a1f2d6b016849e72ffb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/2827ee175c8a5b09d99d0cc04f55bf1644acb607.jpg",
       "hidden": true,
-      "percent": "36.8",
+      "percent": "36.9",
       "group": "Base Game"
     },
     "026": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/87588e246c779eae98d5b989dda808b340c1be29.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/77b7f291771967d3de842d18313bcb6e67188a29.jpg",
       "hidden": true,
-      "percent": "43.3",
+      "percent": "43.4",
       "group": "Base Game"
     },
     "027": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/c5e6394a46105f45cf71c54facf85d5d986ab385.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/498cfa68ab675e87b23563d6270d774132b02388.jpg",
       "hidden": false,
-      "percent": "45.7",
+      "percent": "45.8",
       "group": "Base Game"
     },
     "036": {
@@ -338,7 +338,7 @@
     },
     "039": {
       "name": "Peter's Perfect Parry",
-      "description": "Parry each one of The Nameless Captive's headspins",
+      "description": "Perfect Guard each one of The Nameless Captive's headspins using the Untarnished Seal",
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/f4b145d18b19af93066e4531a4e4f0dcb74b4909.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2584270/b315e38804b279b16d9b57fdabab29ab1da54373.jpg",
       "hidden": true,

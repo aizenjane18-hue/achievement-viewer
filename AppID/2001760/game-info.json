@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/02e7ae77d9aeed3ee761a668bf08d97237a6b2db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/7fc728ca2e2b26ffeea4d294635c21d3d8cb4675.jpg",
       "hidden": true,
-      "percent": "27.5",
+      "percent": "27.6",
       "group": "Base Game"
     },
     "ACH_BEAST_OF_REINCARNATION": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/7ecbf26fec0c63bce3f1a43a9358e93f19b1a963.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f21cae83016f3bdb44f19cff47bfdf5f3ccbc5b9.jpg",
       "hidden": true,
-      "percent": "6.7",
+      "percent": "6.8",
       "group": "Base Game"
     },
     "ACH_THE_ULTIMATE_VESSEL": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f4b07d60ddf1e92157891d2432685d424ada0de7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/29e3f81e914292a629d8d940dba384b005980a49.jpg",
       "hidden": false,
-      "percent": "52.0",
+      "percent": "52.1",
       "group": "Base Game"
     },
     "ACH_GROWTH_OF_IMPURITY": {

@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/796f0aeeb89b9588c9e4239a896bb47a68ec7d16.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/a1102e95ef16aea7a90089dfba2f848cd0fb03a9.jpg",
       "hidden": false,
-      "percent": "2.4",
+      "percent": "2.3",
       "group": "Base Game"
     },
     "0027": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/896ff06946ee4e2523b0c75291ebc9b266e9ab6f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/f652a424468980a500391a533fd467824d81ff93.jpg",
       "hidden": false,
-      "percent": "3.5",
+      "percent": "3.4",
       "group": "Base Game"
     },
     "0033": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/fd44b74dcdca6915ad679ab99b543bd2b6e40e3b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/f652a424468980a500391a533fd467824d81ff93.jpg",
       "hidden": false,
-      "percent": "3.4",
+      "percent": "3.3",
       "group": "Base Game"
     },
     "0035": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/e8a411dd380fd6015b16f75cf587753474518673.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/71e6382a907096c74ed73b0a44c71927ec54fa46.jpg",
       "hidden": false,
-      "percent": "2.0",
+      "percent": "1.9",
       "group": "Base Game"
     },
     "0039": {
@@ -369,7 +369,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/632ccbe67373a5a48316fb242fcfe25cd4f0d384.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1392860/71e6382a907096c74ed73b0a44c71927ec54fa46.jpg",
       "hidden": false,
-      "percent": "1.1",
+      "percent": "1.0",
       "group": "Base Game"
     },
     "0041": {
