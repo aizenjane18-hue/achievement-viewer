@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/55f78138dcb77c6f041096ccfbde0ff25f0521eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/c4cda3805e53130260784e123930f430d8cc620d.jpg",
       "hidden": false,
-      "percent": "22.2",
+      "percent": "22.1",
       "group": "Base Game"
     },
     "ACHIEVEMENT02": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/d4ea35fc8b8cc6ad43a6c591da4a4a64d4e07ffd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/bf1dfbc00efb1f20946af255a70264b42a9f4f28.jpg",
       "hidden": false,
-      "percent": "39.1",
+      "percent": "39.0",
       "group": "Base Game"
     },
     "ACHIEVEMENT24": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/3b3eb034654f24c137ecccd4f4f294dfbdf67548.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/8cc9b12688624a01556231c4e284436d9e74615c.jpg",
       "hidden": false,
-      "percent": "46.6",
+      "percent": "46.5",
       "group": "Base Game"
     },
     "ACHIEVEMENT30": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/b5340b60b34f6b8cfc7cde59fa814f7c4da17b77.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/9e499c9fe5e7d4b0e8870b959df9c669cf5d895f.jpg",
       "hidden": true,
-      "percent": "44.5",
+      "percent": "44.4",
       "group": "Base Game"
     },
     "ACHIEVEMENT48": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/f511eb7bd43ab9ce6e2573fce12860ad87fe1627.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/bfa13fe02e8254440e8032b4c2544ecfe0e9fca2.jpg",
       "hidden": true,
-      "percent": "39.6",
+      "percent": "39.5",
       "group": "Base Game"
     },
     "ACHIEVEMENT50": {

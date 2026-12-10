@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/4b4cf94e283a2ea16c2c34b60bd09c6e758f181e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/84cc0da11e5e7364667bbb0ed13122fd52b1bfcc.jpg",
       "hidden": true,
-      "percent": "38.4",
+      "percent": "38.5",
       "group": "Base Game"
     },
     "DG1_ACH_7": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/efffb517cf1edbf522741d3e889d66c1e07fab61.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/2d1951071190303fc3bb0680cfd1ef640f695f4d.jpg",
       "hidden": true,
-      "percent": "33.7",
+      "percent": "33.8",
       "group": "Base Game"
     },
     "DG1_ACH_10": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/851ea202104a5a769bf0464cf55dd0edd883fab3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/015e3015859a37c8cfa4c3191313b8980a1e9364.jpg",
       "hidden": false,
-      "percent": "37.6",
+      "percent": "37.7",
       "group": "Base Game"
     },
     "DG1_ACH_28": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/164ba585e6be522f4cfea54fd59aea1d293e9478.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/fe35d45690fdf2694afaabf551cc887eba9e56b9.jpg",
       "hidden": false,
-      "percent": "23.0",
+      "percent": "23.1",
       "group": "Base Game"
     },
     "DG1_ACH_30": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/a1967e595514de62620701c0b263afd3be3c8a76.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/4f4a8b676e7b289e39e1b970ad8159f8d5e1084c.jpg",
       "hidden": false,
-      "percent": "44.8",
+      "percent": "44.9",
       "group": "Base Game"
     },
     "DG1_ACH_41": {

@@ -1,7 +1,7 @@
 {
   "appid": "2001760",
   "name": "Beast of Reincarnation",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001760/d068139fe039e26a6a9d9f57ac5d89785b984d33/header.jpg?t=1788151394",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001760/d068139fe039e26a6a9d9f57ac5d89785b984d33/header.jpg?t=1796856889",
   "achievements": {
     "ACH_THE_END_OF_ALL_WISHES": {
       "name": "Duty Fulfilled",
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d4586377b374c61d2d16b053c9da8a16ce55c7be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/273626bb54d7cc1e301282a07888803654d1c341.jpg",
       "hidden": true,
-      "percent": "27.5",
+      "percent": "27.6",
       "group": "Base Game"
     },
     "ACH_CUT": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5e7c92f9fac1c731b197b1fed0955d0b9595bebb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/04cfb408bb5eeeef83fe54fc18fd68fed975b080.jpg",
       "hidden": true,
-      "percent": "3.9",
+      "percent": "4.0",
       "group": "Base Game"
     },
     "ACH_THE_TRUTH_IS_HERE": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d97d31a46310f5ab53d0e7f973d8f2c2fa4280ca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/56843db5f61c1a4564f727d67b87f731d5e6bae9.jpg",
       "hidden": true,
-      "percent": "47.4",
+      "percent": "47.5",
       "group": "Base Game"
     },
     "ACH_WITH_KAGURA": {
