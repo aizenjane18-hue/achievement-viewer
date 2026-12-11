@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/238090/6c66119f243cf12a42ae5ff636cf25fe7a0ce6f0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/238090/4f16adc31e362f80702465b8e49d70169b70bf37.jpg",
       "hidden": false,
-      "percent": "28.5",
+      "percent": "28.4",
       "group": "Base Game"
     },
     "SNIPER3_REWARD_20_EXPLOSIVE_KILLS": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/238090/f548c3044b9eec1570735a9f6048ecd52b3cef4a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/238090/343df720576dfa1b0895762043aeafac7fe67996.jpg",
       "hidden": false,
-      "percent": "13.4",
+      "percent": "13.3",
       "group": "Base Game"
     },
     "SNIPER3_REWARD_FIND_ALL_WAR_DIARIES": {
@@ -495,7 +495,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/238090/a07696dab827290235f05c344801df64700eae37.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/238090/6fa5364ae89b468e7c9ced56f4c2a164973440ce.jpg",
       "hidden": false,
-      "percent": "2.5",
+      "percent": "2.4",
       "group": "Base Game"
     },
     "SNIPER3_REWARD_DLC01_KILL_BELL": {

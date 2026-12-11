@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/fded8a002892e778be5a4cab238295d1f872c58d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/b44f6c73cab31e0daffcb7f246ab9eeecd3730dc.jpg",
       "hidden": true,
-      "percent": "32.4",
+      "percent": "32.5",
       "group": "Base Game"
     },
     "DG1_ACH_11": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/44e9414d70282443073f53e3092c12ee24dd98e7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/29ef246f067ebebd94f341d6ceafacc26eb8db3f.jpg",
       "hidden": false,
-      "percent": "31.4",
+      "percent": "31.5",
       "group": "Base Game"
     },
     "DG1_ACH_12": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/8cd6acfc23428a5a84cf5fd9866a35ee624753c3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/f8bd73392ec694fe1a5bddeb25b30093c2ba201d.jpg",
       "hidden": false,
-      "percent": "46.1",
+      "percent": "46.2",
       "group": "Base Game"
     },
     "DG1_ACH_17": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/b68ef9ecc602fb2aef3d1b0b503927326f1983a5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/96aaf545c432d045cdbb5aadad49a04a74c5e834.jpg",
       "hidden": false,
-      "percent": "36.9",
+      "percent": "37.0",
       "group": "Base Game"
     },
     "DG1_ACH_42": {
@@ -522,7 +522,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/0a0aacfe21757b6245a387935f1bbdaf1699387e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1259420/c2f91e7be88ec1040d706ba2858ec8bf13bc68f1.jpg",
       "hidden": false,
-      "percent": "2.7",
+      "percent": "2.8",
       "group": "Base Game"
     },
     "DG1_ACH_57": {

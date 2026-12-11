@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/02e7ae77d9aeed3ee761a668bf08d97237a6b2db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/7fc728ca2e2b26ffeea4d294635c21d3d8cb4675.jpg",
       "hidden": true,
-      "percent": "27.6",
+      "percent": "27.5",
       "group": "Base Game"
     },
     "ACH_BEAST_OF_REINCARNATION": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d4586377b374c61d2d16b053c9da8a16ce55c7be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/273626bb54d7cc1e301282a07888803654d1c341.jpg",
       "hidden": true,
-      "percent": "27.6",
+      "percent": "27.5",
       "group": "Base Game"
     },
     "ACH_CUT": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/7ecbf26fec0c63bce3f1a43a9358e93f19b1a963.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f21cae83016f3bdb44f19cff47bfdf5f3ccbc5b9.jpg",
       "hidden": true,
-      "percent": "6.8",
+      "percent": "6.7",
       "group": "Base Game"
     },
     "ACH_THE_ULTIMATE_VESSEL": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5e7c92f9fac1c731b197b1fed0955d0b9595bebb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/04cfb408bb5eeeef83fe54fc18fd68fed975b080.jpg",
       "hidden": true,
-      "percent": "4.0",
+      "percent": "3.9",
       "group": "Base Game"
     },
     "ACH_THE_TRUTH_IS_HERE": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/d97d31a46310f5ab53d0e7f973d8f2c2fa4280ca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/56843db5f61c1a4564f727d67b87f731d5e6bae9.jpg",
       "hidden": true,
-      "percent": "47.5",
+      "percent": "47.4",
       "group": "Base Game"
     },
     "ACH_WITH_KAGURA": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/3e40533e0495d9d2b7f519a2c0f9efc4722295bb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/533f4f70227e505e5358109449d7bd476b5d6b62.jpg",
       "hidden": true,
-      "percent": "63.7",
+      "percent": "63.8",
       "group": "Base Game"
     },
     "ACH_CRESCENT": {

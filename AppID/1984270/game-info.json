@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/63e93c3ea82126d629d2882d4e3c053d45a69bd5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/f1bfd3d438439373688607fef9aa5cf318cd2ca4.jpg",
       "hidden": false,
-      "percent": "95.2",
+      "percent": "95.1",
       "group": "Base Game"
     },
     "ACH_ID_03": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/92278aac3f78bb4087d1c9fdc2477ae54c1fe698.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/f1bfd3d438439373688607fef9aa5cf318cd2ca4.jpg",
       "hidden": true,
-      "percent": "74.8",
+      "percent": "74.7",
       "group": "Base Game"
     },
     "ACH_ID_10": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/6485700c635f5be5b03c78555d149cbd889bf2fd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/f1bfd3d438439373688607fef9aa5cf318cd2ca4.jpg",
       "hidden": true,
-      "percent": "62.4",
+      "percent": "62.3",
       "group": "Base Game"
     },
     "ACH_ID_13": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/8baf5e33adc9b441f1bcdf6469ba11abbdc55439.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/f1bfd3d438439373688607fef9aa5cf318cd2ca4.jpg",
       "hidden": true,
-      "percent": "53.4",
+      "percent": "53.5",
       "group": "Base Game"
     },
     "ACH_ID_29": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/53ec7cf549bdc73f3cf054bbb73b7ab27abe6eef.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1984270/f1bfd3d438439373688607fef9aa5cf318cd2ca4.jpg",
       "hidden": true,
-      "percent": "7.6",
+      "percent": "7.7",
       "group": "Base Game"
     },
     "ACH_ID_46": {

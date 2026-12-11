@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/431960/8dcf7978482f1f876e10df9eea85cc6065157118.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/431960/db104329cb8404c97fc7873fa642a4b7be2b33bd.jpg",
       "hidden": false,
-      "percent": "2.0",
+      "percent": "2.1",
       "group": "Base Game"
     },
     "POST_WEB_WALLPAPER": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/431960/f9aa5e3dd5e28e9e1275369ecfea3961f449f53c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/431960/3c89c4575a841ad3d8156d66c13e30e6e7beb18d.jpg",
       "hidden": false,
-      "percent": "5.4",
+      "percent": "5.3",
       "group": "Base Game"
     },
     "SUBSCRIBE_25_WALLPAPERS": {
