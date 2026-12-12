@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/4e4f61b95f11dd772f9c9588c68ee43ae7b18409.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/93747aa61a8ecd716906eda6f56aa0bb1d0f304c.jpg",
       "hidden": true,
-      "percent": "66.1",
+      "percent": "66.2",
       "group": "Base Game"
     },
     "_autoGenTrophy_0004": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/5e673c378c1f348591879ef8e570874e9a6eaace.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/9e81c1212b47d5e122a8e23d8a7ca5e5951282ad.jpg",
       "hidden": true,
-      "percent": "46.2",
+      "percent": "46.3",
       "group": "Base Game"
     },
     "_autoGenTrophy_0007": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/6a042ca6cf07454598dcf225ec08c9a72d64b857.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/04a8495e82238812982a07407d80dc0c4f1e1bcb.jpg",
       "hidden": true,
-      "percent": "42.6",
+      "percent": "42.7",
       "group": "Base Game"
     },
     "_autoGenTrophy_0009": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/6c41189e7ac2125fcd04402f23aae5a1ea901036.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/51603cfbecd0ae3ef67e7d5309484d610b735a09.jpg",
       "hidden": true,
-      "percent": "27.8",
+      "percent": "27.9",
       "group": "Base Game"
     },
     "_autoGenTrophy_0016": {
@@ -450,7 +450,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/d5a3a8d49a5f202efe165ac5ae0ba31a1ca6d132.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2215430/876bb6e1c007af6b85926b8e28b4ad22d0a81de7.jpg",
       "hidden": false,
-      "percent": "28.2",
+      "percent": "28.3",
       "group": "Base Game"
     },
     "_autoGenTrophy_0050": {

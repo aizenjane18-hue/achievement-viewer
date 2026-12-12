@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/d207c63d31d109cc8a56183801231fc2e47dd31e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/3068d923d333b48d38e178887acf1828452769de.jpg",
       "hidden": false,
-      "percent": "46.1",
+      "percent": "46.2",
       "group": "Base Game"
     },
     "ACH_BIFERGAN_RING_OBTAINED": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/84e1039e747fbfbc5fb805e0186cc7e829a88dc1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/e152fab6bccfd80c74aca9ff66993b1d936447aa.jpg",
       "hidden": false,
-      "percent": "38.5",
+      "percent": "38.6",
       "group": "Base Game"
     },
     "ACH_OWN_SHIP": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/50a679a931fa4f1848d8d89b61511056c88b5af6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/8c31c59aa58a7617e61c94ea80d3cb34ffa01667.jpg",
       "hidden": true,
-      "percent": "51.8",
+      "percent": "51.9",
       "group": "Base Game"
     },
     "ACH_REACHED_HELL": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/fe668e3933f1d1de189875803cf5b60163260195.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/278e13077042301fb732590734cd137ca9619143.jpg",
       "hidden": false,
-      "percent": "49.0",
+      "percent": "49.1",
       "group": "Base Game"
     },
     "ACH_MAX_TRAVELER_BOND": {
