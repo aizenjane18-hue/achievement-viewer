@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/5b7e623670f44a3a5864c8e1a51919d3890ccd77.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/ea5a9710fffc2889b578024e8549bb82b5085027.jpg",
       "hidden": true,
-      "percent": "37.7",
+      "percent": "37.8",
       "group": "Base Game"
     },
     "MEDAL_ID_STORY_007": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/e1b953a56166e64c9982f40e85dc6fa74261964d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/3c2588487fd827295ce82aaef505cb9eaa10a6bb.jpg",
       "hidden": false,
-      "percent": "65.2",
+      "percent": "65.3",
       "group": "Base Game"
     },
     "MEDAL_ID_COLLECTION_003": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/98c5149eb18bfd58cf76c4830a9f7fd477bb605d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/c92c487a82fd1db2cde1fd3bed392001e67af6a2.jpg",
       "hidden": false,
-      "percent": "27.8",
+      "percent": "27.9",
       "group": "Base Game"
     },
     "MEDAL_ID_COLLECTION_011": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/ae27950b51411c38fef2fbc52f2640a36f0c94c0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/6258d3362858396f6efa6fe253e954b96c224207.jpg",
       "hidden": false,
-      "percent": "46.8",
+      "percent": "46.9",
       "group": "Base Game"
     },
     "MEDAL_ID_OTHER_001": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/a73c5aedf44a98b43827d51bbbc3c53cfef27d40.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1277400/218a44e4191ba5aff991365c7b5b7ca895974da3.jpg",
       "hidden": false,
-      "percent": "41.7",
+      "percent": "41.8",
       "group": "Base Game"
     },
     "MEDAL_ID_OTHER_003": {

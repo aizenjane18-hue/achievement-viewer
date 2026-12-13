@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/27d8fbbf15364f55f2771ad824fb553efb973e85.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": true,
-      "percent": "44.5",
+      "percent": "44.4",
       "group": "Base Game"
     },
     "ACH_051": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/667e317b847265d751b8c64964bcd08bd458a741.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "26.8",
+      "percent": "26.7",
       "group": "Hell Rising"
     },
     "ACH_052": {
@@ -621,7 +621,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
-      "percent": "0.4",
+      "percent": "0.3",
       "group": "Bloody Insurrection"
     },
     "ACH_069": {
@@ -630,7 +630,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": false,
-      "percent": "0.5",
+      "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_070": {
@@ -666,7 +666,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": false,
-      "percent": "0.4",
+      "percent": "0.3",
       "group": "Bloody Insurrection"
     },
     "ACH_074": {
@@ -675,7 +675,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
-      "percent": "0.4",
+      "percent": "0.3",
       "group": "Bloody Insurrection"
     },
     "ACH_075": {

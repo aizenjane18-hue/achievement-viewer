@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/23107a287f163a0dca6e9a77ec4ef7df4234d370.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/7c35a490b6ea63a54aba6d8c67caba4040791e28.jpg",
       "hidden": true,
-      "percent": "43.8",
+      "percent": "43.9",
       "group": "Base Game"
     },
     "ACH_ARENA_CONSTRUCTION": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/9cfe64e8496e5b983b6fa5eddd7a2b415aefce28.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/01c430cb81a1f57841146f80e71b6ffc14ed4584.jpg",
       "hidden": true,
-      "percent": "42.8",
+      "percent": "42.9",
       "group": "Base Game"
     },
     "ACH_TOWN_LEVEL_MAX": {
