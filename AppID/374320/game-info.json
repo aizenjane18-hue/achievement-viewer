@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/16f8a5dfef5078c95cb035dd5f2c7827e0e6ae2a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/95b9965cf8d17e9f3fd545095263132fcc6d1ec9.jpg",
       "hidden": true,
-      "percent": "21.3",
+      "percent": "21.4",
       "group": "Base Game"
     },
     "ACH03": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/66a19914afecedfe339bd88102927ae997c44534.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/95b9965cf8d17e9f3fd545095263132fcc6d1ec9.jpg",
       "hidden": true,
-      "percent": "59.9",
+      "percent": "60.0",
       "group": "Base Game"
     },
     "ACH20": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/cd28ea12ab12addfd98f41082425e84e93cd2e9d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/95b9965cf8d17e9f3fd545095263132fcc6d1ec9.jpg",
       "hidden": true,
-      "percent": "49.3",
+      "percent": "49.4",
       "group": "Base Game"
     },
     "ACH34": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/331e956b8c41dd91027aca5636edc809179ed46f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/374320/95b9965cf8d17e9f3fd545095263132fcc6d1ec9.jpg",
       "hidden": true,
-      "percent": "48.0",
+      "percent": "48.1",
       "group": "Base Game"
     },
     "ACH35": {
