@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/602ee8c20ef1d17c7e4428a85b3cbcbc78843df4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/ee54eaa5b1926576d66646f71472990812b4f653.jpg",
       "hidden": false,
-      "percent": "43.1",
+      "percent": "43.0",
       "group": "Base Game"
     },
     "Achievement_GOSCC_8": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/c0a8abfe121396d38573aa7f1dff601585a6faad.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/3d38d727708235442c96f127123af5ddf6da3422.jpg",
       "hidden": false,
-      "percent": "30.1",
+      "percent": "30.0",
       "group": "Base Game"
     },
     "Achievement_GOSCC_10": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/4ad80cd91209bbb3a875b66d525e34c9c22944eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/a3359834bd68316371f0a4f8056c682a117f16bd.jpg",
       "hidden": false,
-      "percent": "32.2",
+      "percent": "32.1",
       "group": "Base Game"
     },
     "Achievement_GOSCC_13": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/6bdd7902dd986fdb1fff23134a8e89c5a4f2e3a8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/c91e520fab75c17eeb74b922070e492caec86c61.jpg",
       "hidden": true,
-      "percent": "8.0",
+      "percent": "7.9",
       "group": "Base Game"
     },
     "Achievement_GOSCC_15": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/e121e19a5ec7247d8f39064e2c198208b0cd6d58.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1426210/035a957d3c55e93ff8911d869e9225165a8df837.jpg",
       "hidden": false,
-      "percent": "9.8",
+      "percent": "9.7",
       "group": "Base Game"
     }
   },

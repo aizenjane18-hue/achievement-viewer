@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/653af8ab9ee57dd9c85411391f3705e2c9f507b3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/8767da4f8b9dbedd396df556ca2919b033c2e489.jpg",
       "hidden": true,
-      "percent": "90.2",
+      "percent": "90.1",
       "group": "Base Game"
     },
     "Boss_02": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/857d78420bef7ea38bd2752f2142e75ba1137b1c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/8767da4f8b9dbedd396df556ca2919b033c2e489.jpg",
       "hidden": true,
-      "percent": "48.3",
+      "percent": "48.4",
       "group": "Base Game"
     },
     "Boss_10": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/100db12f344684eef6275fa4f9c6a23cca15c55c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/8767da4f8b9dbedd396df556ca2919b033c2e489.jpg",
       "hidden": true,
-      "percent": "34.3",
+      "percent": "34.4",
       "group": "Base Game"
     },
     "Sub_07": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/09c097efeb0b8225ee490d5d6d3ecbc6b2a5d0d4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/8767da4f8b9dbedd396df556ca2919b033c2e489.jpg",
       "hidden": false,
-      "percent": "51.7",
+      "percent": "51.8",
       "group": "Base Game"
     },
     "Mission_03": {
@@ -360,7 +360,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/6be3ca13d7a582d46aa40650314f19f2676c99fd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2680010/8767da4f8b9dbedd396df556ca2919b033c2e489.jpg",
       "hidden": false,
-      "percent": "66.0",
+      "percent": "66.1",
       "group": "Base Game"
     },
     "Mission_13": {

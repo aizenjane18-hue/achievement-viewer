@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ddc7cb6b2b906ae64886efb6cbb3f5a6a06640d5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/781948ed0a05e3092d09c0f0291ef7332acb6ded.jpg",
       "hidden": false,
-      "percent": "27.4",
+      "percent": "27.3",
       "group": "Base Game"
     },
     "CLEAR_SHO_STORY": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/18e6d0c178222fe9e11314d59ed749b485cbb942.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/902e07cd2b103199fa96235f26b0e037e1542b21.jpg",
       "hidden": false,
-      "percent": "6.5",
+      "percent": "6.4",
       "group": "Base Game"
     },
     "FIRST_9999_DAMAGE": {
