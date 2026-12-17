@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/d0187b933d9da3d17e062e44b2edb6d3178a7d00.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": true,
-      "percent": "54.5",
+      "percent": "54.6",
       "group": "Base Game"
     },
     "ACH_008": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/a7fa2dc761fccbceeaafa5bfa095ec529c2dd1d8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": true,
-      "percent": "42.5",
+      "percent": "42.6",
       "group": "Base Game"
     },
     "ACH_012": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/c0925ee67ccd85275a4076974f46322f55a69b28.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": false,
-      "percent": "82.9",
+      "percent": "82.8",
       "group": "Base Game"
     },
     "ACH_020": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/945bd6feb5115a0e6d1345bcc767b7a8da7bbf50.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": false,
-      "percent": "29.9",
+      "percent": "30.0",
       "group": "Base Game"
     },
     "ACH_035": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/3305146b3d41239e0433dfbd3867df8dd3d96197.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/6e8bc359fa978c42faea0d99beb4aa3287891367.jpg",
       "hidden": true,
-      "percent": "48.5",
+      "percent": "48.6",
       "group": "Base Game"
     },
     "ACH_042": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/667e317b847265d751b8c64964bcd08bd458a741.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "27.0",
+      "percent": "27.1",
       "group": "Hell Rising"
     },
     "ACH_052": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/ad0b994f48531e89365fd7fd0a95fc1a6903dff5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "22.4",
+      "percent": "22.5",
       "group": "Hell Rising"
     },
     "ACH_053": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/d810a054105350bd0da8a74e1ed1bb5c7263562d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "20.4",
+      "percent": "20.5",
       "group": "Hell Rising"
     },
     "ACH_054": {
@@ -495,7 +495,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/a3be8d0944b623d970aacf08c829c077d0926b18.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "23.2",
+      "percent": "23.3",
       "group": "Hell Rising"
     },
     "ACH_055": {
@@ -531,7 +531,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/1279efc03ab05492642bece0ae4784151aebe040.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": false,
-      "percent": "4.8",
+      "percent": "4.9",
       "group": "Hell Rising"
     },
     "ACH_059": {
@@ -540,7 +540,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/14b21ec4aec64ce8c9cc06bf7aba0946fe6381e3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": false,
-      "percent": "12.0",
+      "percent": "12.1",
       "group": "Hell Rising"
     },
     "ACH_060": {
@@ -549,7 +549,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/75cece2bacaeefe5add7a914aef6bae2c2938a33.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": false,
-      "percent": "14.9",
+      "percent": "15.0",
       "group": "Hell Rising"
     },
     "ACH_061": {
@@ -558,7 +558,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/84667a70da334bfac92a8e8789f2ccf04775ebc8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": false,
-      "percent": "9.6",
+      "percent": "9.7",
       "group": "Hell Rising"
     },
     "ACH_062": {
@@ -567,7 +567,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/40d3a402c606bed4d7995ab4c4d47cb2114f5822.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "6.7",
+      "percent": "6.8",
       "group": "Hell Rising"
     },
     "ACH_063": {
@@ -576,112 +576,112 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/7d5aa250a3c76461be49472c0ab46275708621fc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/55630de6cc89cac91679be48b1cfb2c72b6818e2.jpg",
       "hidden": true,
-      "percent": "7.4",
+      "percent": "7.5",
       "group": "Hell Rising"
     },
     "ACH_064": {
-      "name": "DLC2_001_NAME",
-      "description": "DLC2_001_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "Light of Hope",
+      "description": "Defeated Amakusa Shiro.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/fdbbdeb03b49ad8c33135a024639745553288e4d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_065": {
-      "name": "DLC2_002_NAME",
-      "description": "DLC2_002_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "Blue-Eyed Samurai",
+      "description": "Defeated the blue-eyed samurai and brought him back to his senses.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/ffd31cab073594e4dbbadb77f746e4373416da38.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_066": {
-      "name": "DLC2_003_NAME",
-      "description": "DLC2_003_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "Despair and Determination",
+      "description": "Defeated Yamahime and established a bond with Amakusa Shiro.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/c152ba85991d5c2aff20aae3842a3ce2da480d3f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_067": {
-      "name": "DLC2_004_NAME",
-      "description": "DLC2_004_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "An Ancient Evil Dwells",
+      "description": "Defeated Tsuchigumo.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/d54ab4351fff23bd8219e6bc0adf350e154642c8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_068": {
-      "name": "DLC2_005_NAME",
-      "description": "DLC2_005_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "The End of Ambition",
+      "description": "Destroyed the Crucinite harbored within Rodrigo's Guardian Spirit.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/b74cb54c9eff206ab2c078bd254fae1c6883f21f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_069": {
-      "name": "DLC2_006_NAME",
-      "description": "DLC2_006_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "Answering to the People of Shimabara",
+      "description": "Completed all Myths in Bloody Insurrection.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/c241ed14d03aae002202eccf2b14a9da76728a0e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": false,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_070": {
-      "name": "DLC2_007_NAME",
-      "description": "DLC2_007_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "Friend of the Shimabara Nigitama",
+      "description": "Guided all Kodama home and petted all Chijiko and Scampusses in Bloody Insurrection.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/b76f87e8fc3673a804fc93870cebef469483375e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": false,
       "percent": "0.3",
       "group": "Bloody Insurrection"
     },
     "ACH_071": {
-      "name": "DLC2_008_NAME",
-      "description": "DLC2_008_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "New Warrior of the West",
+      "description": "Defeated all masters in Bloody Insurrection.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/cde7cb574858475c9a6c08a617caf8afc57c7f22.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": false,
       "percent": "0.3",
       "group": "Bloody Insurrection"
     },
     "ACH_072": {
-      "name": "DLC2_009_NAME",
-      "description": "DLC2_009_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "One Who Invites Carnage",
+      "description": "Stepped into the Battlefield of Carnage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/5623cbc3538dbc9faf292a1926b54ecc4f12ed68.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": false,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_073": {
-      "name": "DLC2_010_NAME",
-      "description": "DLC2_010_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "One Who Hungers for Battle",
+      "description": "Traversed the fourth floor of the Battlefield of Carnage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0ab427965838db77718d321ad3bdaadfdff55959.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": false,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_074": {
-      "name": "DLC2_011_NAME",
-      "description": "DLC2_011_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "A Sister’s Duty",
+      "description": "Completed the Myth Spirit Tree Guardian.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/3cfff35a2897790d48b2ad806bc74719a7bd3250.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
       "percent": "0.4",
       "group": "Bloody Insurrection"
     },
     "ACH_075": {
-      "name": "DLC2_012_NAME",
-      "description": "DLC2_012_DESCRIPTION",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
+      "name": "Hot Spring Enthusiast",
+      "description": "Bathed in a hot spring while accompanying any Bloody Insurrection NPC.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/f7301500afaee254c042c9d0816d2a84c16bb7c1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3681010/0482cca6aab252fc9a357bbf4a63cce5af6838eb.jpg",
       "hidden": true,
       "percent": "0.4",

@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/2aac1148eb31a6f02c7e33034539053a6c807407.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/336365f1261b26b685c50495332fb8b51f024ebe.jpg",
       "hidden": true,
-      "percent": "61.1",
+      "percent": "61.2",
       "group": "Base Game"
     },
     "TRDefeatNoel": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/e959869f902a2f5492b01df9735a486aa85a81b3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c288dbe4e76eef2e042d8019db1f376037ceebf2.jpg",
       "hidden": false,
-      "percent": "75.5",
+      "percent": "75.6",
       "group": "Base Game"
     },
     "TRBattleFormation2": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/c234c3a330bbf41d64d2b937dda9f2d0d0c32b2d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2455640/5e10c5043ee04a10cdead930a06d95d87300eb51.jpg",
       "hidden": false,
-      "percent": "78.2",
+      "percent": "78.3",
       "group": "Base Game"
     },
     "TRGetAbillity2": {
