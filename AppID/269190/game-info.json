@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/d2dda137d51641b4c1936925639abb021f2fa578.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/0837af3d96f307294f1d42dc9d2e87850d03447b.jpg",
       "hidden": false,
-      "percent": "42.1",
+      "percent": "42.0",
       "group": "Base Game"
     },
     "CrystalBearer": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/0b8f8a17a8b85a2ca23e75abecac08e108458deb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/b25df7ac81cf76d1773df65f38f4b23a2b804ca3.jpg",
       "hidden": false,
-      "percent": "29.5",
+      "percent": "29.4",
       "group": "Base Game"
     },
     "TheLongNight": {
