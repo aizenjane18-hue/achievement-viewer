@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c42233744adff81e5003aa115e3fef123bb321e3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/1d789beb8eddf163b72122de63862cf928dea4e0.jpg",
       "hidden": true,
-      "percent": "36.9",
+      "percent": "36.8",
       "group": "Base Game"
     },
     "ACH_DELICIOUS": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f709a5faede11a0ac8972f0280ddb84a4610ae64.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/4382e40b03b00f1a7cf385e62e16226ec9b1c96b.jpg",
       "hidden": true,
-      "percent": "58.8",
+      "percent": "58.7",
       "group": "Base Game"
     },
     "ACH_WITH_KUU": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/f4b07d60ddf1e92157891d2432685d424ada0de7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/29e3f81e914292a629d8d940dba384b005980a49.jpg",
       "hidden": false,
-      "percent": "52.1",
+      "percent": "52.0",
       "group": "Base Game"
     },
     "ACH_GROWTH_OF_IMPURITY": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/beb9eece4bf54043d1ba5872fe9ad9f05dcf1365.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/04b75a3b52a3569218b595d068b199706cfd6757.jpg",
       "hidden": false,
-      "percent": "82.7",
+      "percent": "82.6",
       "group": "Base Game"
     },
     "ACH_NUSHI_SHIKA": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/688b0b902c23a830408429e2077b1bcf01799ec2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/5003b339ba523330bc93947c4bb0e2b0d3a109bf.jpg",
       "hidden": true,
-      "percent": "44.9",
+      "percent": "44.8",
       "group": "Base Game"
     },
     "ACH_NUSHI_KUMA": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c364f837c865442360b618e35fd2e349a9e1f304.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/98f9714479f4f54ddf80f3b16d6e57123ca6fe29.jpg",
       "hidden": true,
-      "percent": "27.9",
+      "percent": "27.8",
       "group": "Base Game"
     }
   },
