@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/6f8961a6002373e4cdf8082d2e959c49b2ca6d25.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0fe6bee77a4420c0e4f5375894c8a25a6380744b.jpg",
       "hidden": true,
-      "percent": "8.9",
+      "percent": "9.0",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_33": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/9b6d5f754363f5e4b4c90d81f5a2ae17cddf578a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/8a1da0be3b5e6bfbf19a730da9df5fa7bc0b5631.jpg",
       "hidden": false,
-      "percent": "4.3",
+      "percent": "4.2",
       "group": "Throes of the Watchmaker"
     },
     "SOS_ACHIEVEMENT_52": {

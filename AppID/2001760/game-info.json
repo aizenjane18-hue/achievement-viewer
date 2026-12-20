@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/ab6d25f16b7d080f86292eea20ee0ab3211dfde4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c9d6f2c8e0fd729eae285350855df36e575ae1c9.jpg",
       "hidden": true,
-      "percent": "23.4",
+      "percent": "23.3",
       "group": "Base Game"
     },
     "ACH_REQUIEM_FOR_EMMA": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/c364f837c865442360b618e35fd2e349a9e1f304.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/98f9714479f4f54ddf80f3b16d6e57123ca6fe29.jpg",
       "hidden": true,
-      "percent": "27.8",
+      "percent": "27.9",
       "group": "Base Game"
     }
   },

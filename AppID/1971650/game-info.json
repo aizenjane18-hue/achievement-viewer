@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3fb02717368c4f6a7a35f024671ec46ac9e2b43a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/54f662b3a3534329d05d79fb9411ec0cd7e64393.jpg",
       "hidden": false,
-      "percent": "78.4",
+      "percent": "78.3",
       "group": "Base Game"
     },
     "FIRST_LINER_SHIP": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/55c49b31c94ed4ebdd09f8432db46a65ad3c6487.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/22998ea86b2b524f74fef47ccfdef6f098963a72.jpg",
       "hidden": false,
-      "percent": "45.8",
+      "percent": "45.7",
       "group": "Base Game"
     },
     "CLEAR_GAK_STORY": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/4a39fc873092818a07d89c44350e8368f170b4ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/397302ca4c15057e13b9997059d4d5d2b9d7a077.jpg",
       "hidden": false,
-      "percent": "26.4",
+      "percent": "26.3",
       "group": "Base Game"
     },
     "CLEAR_KUS_STORY": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3d7f3b05ff073d35cc35092b313e1657efd0d78a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/f0aefe3c1aecc4d3e69213728f58daa65420a313.jpg",
       "hidden": false,
-      "percent": "43.6",
+      "percent": "43.5",
       "group": "Base Game"
     },
     "CLEAR_ODO_KEN_COUPLE_STORY": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/06db760585232f14d409322efa51f7c68f78e179.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/d4577484e4d4a4165b9d2dd91062dba60d2471e0.jpg",
       "hidden": false,
-      "percent": "40.8",
+      "percent": "40.7",
       "group": "Base Game"
     },
     "CLEAR_EX_BOSS": {
