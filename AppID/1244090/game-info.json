@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/129e59c4a18df851b7e08f7c7b72b61b3f3b54c6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/83601a7f19d385d6fed2694f0b673b5aa770e21f.jpg",
       "hidden": true,
-      "percent": "36.9",
+      "percent": "36.8",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_9": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0d2eb36970486cf67bf503a03875e0f8b3c611b4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/8624c9285b5a9375f5c6c0d7956aaab1895ef47b.jpg",
       "hidden": true,
-      "percent": "32.2",
+      "percent": "32.1",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_10": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/6f8961a6002373e4cdf8082d2e959c49b2ca6d25.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0fe6bee77a4420c0e4f5375894c8a25a6380744b.jpg",
       "hidden": true,
-      "percent": "9.0",
+      "percent": "8.9",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_33": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/c8dd4d04cab26be2e03d8d97c16c37d3a5ce1f3b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/30bbafb6cc0fc0dfcb545e83f1a4fcfb37a0b8ac.jpg",
       "hidden": false,
-      "percent": "65.5",
+      "percent": "65.4",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_37": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/9b6d5f754363f5e4b4c90d81f5a2ae17cddf578a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/8a1da0be3b5e6bfbf19a730da9df5fa7bc0b5631.jpg",
       "hidden": false,
-      "percent": "4.2",
+      "percent": "4.3",
       "group": "Throes of the Watchmaker"
     },
     "SOS_ACHIEVEMENT_52": {
