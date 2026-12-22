@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/ad7b102739ec596de12b7eb3bfad8abdbe91b95c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/85c678d728422a3e2a23a1e682b265c0d7bbae21.jpg",
       "hidden": true,
-      "percent": "28.7",
+      "percent": "28.6",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_14": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/d42b4f043ab4a37d7fe0254f124108a21a242eea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/4b097d86a1a49e4e91f3e35081a8496877a761c8.jpg",
       "hidden": true,
-      "percent": "25.6",
+      "percent": "25.5",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_19": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/d141651289f330e9c44a0d5d6f00c4e5e328329f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0ac0a7489b4d148bccab2453aa0a3eb5abfa4319.jpg",
       "hidden": false,
-      "percent": "41.4",
+      "percent": "41.5",
       "group": "Dawn of Equinox"
     },
     "SOS_ACHIEVEMENT_45": {
