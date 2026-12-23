@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/ffeb24e8dd50552141e083cd88d19dbf2216ada6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/89994f564f464a27f9b2ca0d9f4173f2223bec7f.jpg",
       "hidden": false,
-      "percent": "61.8",
+      "percent": "61.9",
       "group": "Base Game"
     },
     "ACH_ALEFAN_RING_OBTAINED": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/d924e12bbfc193bf38b39bb03467ca3519181248.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/73284c6816522550a9cc70369a807b51498e57d9.jpg",
       "hidden": false,
-      "percent": "81.0",
+      "percent": "81.1",
       "group": "Base Game"
     },
     "ACH_FARM_CONSTRUCTION": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/f61e1b4abbe5b9a3befb8a89ebae6390697020c7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/95b1b9629a10017c82ce83af3b8cb5cb84915448.jpg",
       "hidden": false,
-      "percent": "73.4",
+      "percent": "73.5",
       "group": "Base Game"
     },
     "ACH_SHOP_CONSTRUCTION": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/1128994e9e884dd39bfb9c242f961eb6cec27d09.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/7e24a53e2bbd318c15fa3783c7e63bdcecfba3d4.jpg",
       "hidden": false,
-      "percent": "48.0",
+      "percent": "48.1",
       "group": "Base Game"
     },
     "ACH_TORCH_CONSTRUCTION": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/7d1a8f5445a73daad6b20d888d61dffb51c91b7b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/dc4b127b28410e2655a9568df4d5deb779f12dac.jpg",
       "hidden": false,
-      "percent": "47.5",
+      "percent": "47.6",
       "group": "Base Game"
     },
     "ACH_MUSEUM_CONSTRUCTION": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/dc168e13dd141b2eca52839aecb3fdfa61eb33dc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/4f444b8e4fac82b83ed5724b846267a33f87b1fa.jpg",
       "hidden": true,
-      "percent": "16.2",
+      "percent": "16.3",
       "group": "Base Game"
     },
     "ACH_ALL_TREASURES_OBTAINED": {

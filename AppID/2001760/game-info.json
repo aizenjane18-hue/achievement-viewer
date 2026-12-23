@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/77cadeae79347ece37e5f25673c83cdebb880ba2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/ee42c0baa167ae3d81548dc6be5d78bb4ae70d08.jpg",
       "hidden": true,
-      "percent": "35.9",
+      "percent": "36.0",
       "group": "Base Game"
     },
     "ACH_TOGETHER_FOREVER": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/93c5d02e9c49b39764fce3ef51473e65ad0a48b9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2001760/2a76e4e892c86c3b9c5a7136a6ad4a579caaa146.jpg",
       "hidden": true,
-      "percent": "57.2",
+      "percent": "57.3",
       "group": "Base Game"
     },
     "ACH_PURIFIER": {

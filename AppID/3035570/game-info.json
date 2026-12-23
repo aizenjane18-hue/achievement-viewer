@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/1f41c1244b65ff50cf35eb12d9ad81c63a79b5ad.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/99a97e2d3a702e9f14027cefb78f7a238d1c1005.jpg",
       "hidden": true,
-      "percent": "34.6",
+      "percent": "34.5",
       "group": "Base Game"
     },
     "ACMirage_Ach_8": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/f0b4e03ab70cdb0545d91d684c5bfa03155851f1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/c4c1211bb1b954d90a333263c687a3ab1a860168.jpg",
       "hidden": false,
-      "percent": "35.4",
+      "percent": "35.3",
       "group": "Base Game"
     },
     "ACMirage_Ach_15": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/b43d20a572000eaab356ab7a19c24218b60bdb16.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/e75f457ef9994b3e939cfaa2e03e35080d6f7710.jpg",
       "hidden": false,
-      "percent": "38.9",
+      "percent": "38.8",
       "group": "Base Game"
     },
     "ACMirage_Ach_32": {
@@ -360,7 +360,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/6e9c74c35763a3fb5c69e12ac525b816cb7f9393.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/f79f121b488f7556269aae78319f7f5232ee3cb2.jpg",
       "hidden": false,
-      "percent": "51.1",
+      "percent": "51.0",
       "group": "Base Game"
     },
     "ACMirage_Ach_41": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/b7e39faa08e5c6969cf67685f5c7e2315a85b338.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3035570/e0afcbdfae8239ca4dc41eacf91aa969d29d9b1a.jpg",
       "hidden": false,
-      "percent": "49.0",
+      "percent": "48.9",
       "group": "Base Game"
     },
     "ACMirage_Ach_45": {
