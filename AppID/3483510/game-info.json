@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/09656789ac60542e0f4efcd8346870d2f34ab5b1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/ba3309a19a6fbdc6842667f6141c93d87b451a0c.jpg",
       "hidden": false,
-      "percent": "61.2",
+      "percent": "61.1",
       "group": "Base Game"
     },
     "ACH_ALL_WEAPONS": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/10bb90cc348abd4848ac9c6603ad7414f2c9e2f9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/c75e0cb2b7ced5cb3c02062b38b51332c380deaa.jpg",
       "hidden": false,
-      "percent": "28.9",
+      "percent": "28.8",
       "group": "Base Game"
     },
     "ACH_ALL_ACCESSORIES": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/9dbc6db6bd29268685f6c5be070d55b4ba6104a6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/039240d1cd1198d26e70b61ae742b064eec4ed2b.jpg",
       "hidden": false,
-      "percent": "80.6",
+      "percent": "80.5",
       "group": "Base Game"
     },
     "ACH_HP_MAXED_ALL": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/ef8f8cd7d8ee93dd8021d05e847cee9ad8fde80b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/64c6927b1103d58dca7e4a2ec113881fd1bfd80f.jpg",
       "hidden": false,
-      "percent": "76.3",
+      "percent": "76.2",
       "group": "Base Game"
     },
     "ACH_ENEMIES_KILLED_SPEAR": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/6aa1ed9498ea35597e670087916ba6cd7f510be3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/12d61ecf6d33e77fba7e85db989ac0b0912485f9.jpg",
       "hidden": false,
-      "percent": "21.3",
+      "percent": "21.2",
       "group": "Base Game"
     },
     "ACH_ENEMIES_KILLED_BOOMERANG": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/aff7a61d2ba8ca6adc629dab9fad92fb7b47f85a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/d874bcf4a806e2627618ab9acecb3253d278613b.jpg",
       "hidden": true,
-      "percent": "57.5",
+      "percent": "57.4",
       "group": "Base Game"
     },
     "ACH_SPECIFIC_ENEMY_KILLED_1": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/dbbe15eec20fd7515287cb1a8f22fb98f6107414.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/015d2362cd41b4945a416234664d0a335c7b6870.jpg",
       "hidden": true,
-      "percent": "51.0",
+      "percent": "50.9",
       "group": "Base Game"
     },
     "ACH_CHAIN_ACHIEVED": {

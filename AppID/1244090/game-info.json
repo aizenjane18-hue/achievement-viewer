@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/e8a2b769a7e6a1a52283e88e07a3fe96a95506b1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/d71089320e051d461ce2e98823c38e8617b2c126.jpg",
       "hidden": true,
-      "percent": "41.9",
+      "percent": "42.0",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_5": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/ab7a3a6d169007ae97335d9402097d69ef26bb08.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/1bcdd474554a6f5bce3bb8d668f3aeaf67f6f7e8.jpg",
       "hidden": true,
-      "percent": "37.3",
+      "percent": "37.4",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_8": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/129e59c4a18df851b7e08f7c7b72b61b3f3b54c6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/83601a7f19d385d6fed2694f0b673b5aa770e21f.jpg",
       "hidden": true,
-      "percent": "36.8",
+      "percent": "36.9",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_9": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0d2eb36970486cf67bf503a03875e0f8b3c611b4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/8624c9285b5a9375f5c6c0d7956aaab1895ef47b.jpg",
       "hidden": true,
-      "percent": "32.1",
+      "percent": "32.2",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_10": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/ad7b102739ec596de12b7eb3bfad8abdbe91b95c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/85c678d728422a3e2a23a1e682b265c0d7bbae21.jpg",
       "hidden": true,
-      "percent": "28.6",
+      "percent": "28.7",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_14": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/d42b4f043ab4a37d7fe0254f124108a21a242eea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/4b097d86a1a49e4e91f3e35081a8496877a761c8.jpg",
       "hidden": true,
-      "percent": "25.5",
+      "percent": "25.6",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_19": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/d1b06137e2fe510f7e39cffabd9d5945041e5348.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/b2dda061b572913cf08ac149c73889b5e4e164b7.jpg",
       "hidden": true,
-      "percent": "13.1",
+      "percent": "13.2",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_23": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/c8dd4d04cab26be2e03d8d97c16c37d3a5ce1f3b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/30bbafb6cc0fc0dfcb545e83f1a4fcfb37a0b8ac.jpg",
       "hidden": false,
-      "percent": "65.4",
+      "percent": "65.5",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_37": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0b3579848e4b798c6769d3b47dd4b2759a23816a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/1b31d63f0aa0a40dcc57eb070c2bbeb04c9416ae.jpg",
       "hidden": false,
-      "percent": "18.3",
+      "percent": "18.4",
       "group": "Base Game"
     },
     "SOS_ACHIEVEMENT_40": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/d141651289f330e9c44a0d5d6f00c4e5e328329f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244090/0ac0a7489b4d148bccab2453aa0a3eb5abfa4319.jpg",
       "hidden": false,
-      "percent": "41.5",
+      "percent": "41.4",
       "group": "Dawn of Equinox"
     },
     "SOS_ACHIEVEMENT_45": {

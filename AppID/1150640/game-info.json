@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/40c3334f72b04381ce91aec02d4b21ed9ffff2de.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/37fce5985478f87c8d50da9295a1e33a90348c9b.jpg",
       "hidden": false,
-      "percent": "46.2",
+      "percent": "46.1",
       "group": "Base Game"
     },
     "ID_PENDULUM_SWING": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/d67e4d654e9e8b9cfad12d33a766621165c1f5a9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/62238024f76e73ad750ac96884dc9f8c845c33bc.jpg",
       "hidden": false,
-      "percent": "57.3",
+      "percent": "57.2",
       "group": "Base Game"
     },
     "ID_FINAL_FLAME": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/7063c649da6c1dc151c937bef96a55d029cf576d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/e0df3123ba8f4907799f2de8ae2227f6a9174e68.jpg",
       "hidden": false,
-      "percent": "19.8",
+      "percent": "19.7",
       "group": "Base Game"
     },
     "ID_STAUNCH_DEFENDER": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/878d2aab0c2bb356eb1674d0e339fce7c66edc9c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/fac032622658f33e1b40fbdda404bc509669de8c.jpg",
       "hidden": false,
-      "percent": "13.0",
+      "percent": "12.9",
       "group": "Base Game"
     },
     "ID_INTO_THE_VRAINS": {

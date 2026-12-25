@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/ef08e2315230487a221c141ea902efc5c6822bdf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": false,
-      "percent": "93.1",
+      "percent": "93.0",
       "group": "Base Game"
     },
     "ACH_LOCATION_VILLAGE": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/8addc533969aa1e29245a6f1898bc29c69125ab9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": true,
-      "percent": "39.6",
+      "percent": "39.5",
       "group": "Base Game"
     },
     "ACH_BOSS_WOODSMITH": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/b821405bfe09a1a8424511dfcd21208f8c2c55a3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": true,
-      "percent": "28.9",
+      "percent": "28.8",
       "group": "Base Game"
     },
     "ACH_BOSS_TOSHI": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/3891588a9553dd8d2edbf219b01eacd83ff665f9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": false,
-      "percent": "28.9",
+      "percent": "28.8",
       "group": "Base Game"
     },
     "ACH_CHALLENGE_MULTISHOT": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/7d1d5d7e58fc8dffc17f51b5cade5581f1cb243c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": false,
-      "percent": "23.3",
+      "percent": "23.2",
       "group": "Base Game"
     },
     "ACH_CHALLENGE_BOMB": {
