@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/ab0a8772a2c0d782bc0377959bb882394b1f3579.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/1e7d6949469176468282cb822f564e578852dabb.jpg",
       "hidden": false,
-      "percent": "44.0",
+      "percent": "44.1",
       "group": "Base Game"
     },
     "ID_GET_YOUR_GAME_ON": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/878d2aab0c2bb356eb1674d0e339fce7c66edc9c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/fac032622658f33e1b40fbdda404bc509669de8c.jpg",
       "hidden": false,
-      "percent": "12.9",
+      "percent": "13.0",
       "group": "Base Game"
     },
     "ID_INTO_THE_VRAINS": {
