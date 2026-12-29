@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/1c805252f2d1258fb7e8ba4a95c3556c2326b77a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/a19f19c33e22a2de732bdf988dee656dd47d2091.jpg",
       "hidden": false,
-      "percent": "61.5",
+      "percent": "61.4",
       "group": "Base Game"
     },
     "ACH_BRAND_RING_OBTAINED": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/952e3725a7b5e66f8d10fea680f8047410189cd7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/2b662153d3aee9eb19ef84a4088c59eede8016e8.jpg",
       "hidden": false,
-      "percent": "38.5",
+      "percent": "38.4",
       "group": "Base Game"
     },
     "ACH_SILTIGE_RING_OBTAINED": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/50a679a931fa4f1848d8d89b61511056c88b5af6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/8c31c59aa58a7617e61c94ea80d3cb34ffa01667.jpg",
       "hidden": true,
-      "percent": "51.6",
+      "percent": "51.5",
       "group": "Base Game"
     },
     "ACH_REACHED_HELL": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/5d521a02398cfbf0976efc3f24e0be1e628c7d41.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3014320/3052248c76d86534d2aa7e49c28367343c20f978.jpg",
       "hidden": true,
-      "percent": "34.8",
+      "percent": "34.7",
       "group": "Base Game"
     },
     "ACH_ALL_LANDS_TRAVELED": {
