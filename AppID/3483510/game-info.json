@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/7d3b046340feb8c215aca4d5a45b63c4bd78fdc9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/bb17c59243b848ebd7f4a2d26d87a6d93f37c1c5.jpg",
       "hidden": true,
-      "percent": "54.3",
+      "percent": "54.2",
       "group": "Base Game"
     },
     "ACH_EVENT_SCENE_5": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/376e64dae59923696b829f5e0d50413b9c31b8a5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/88d02554dd701109f4497b353dce674d7f4fae0c.jpg",
       "hidden": false,
-      "percent": "44.1",
+      "percent": "44.0",
       "group": "Base Game"
     },
     "ACH_QUEST_CLEARED_ALL": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/e67e9f9d35d67d009b140819a0998e356cb3a0a8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3483510/ec7576e3add3ca92b21455a2f50bcb395e1d2532.jpg",
       "hidden": true,
-      "percent": "13.2",
+      "percent": "13.1",
       "group": "Base Game"
     },
     "ACH_HERO_TRIAL_CLEARED": {
