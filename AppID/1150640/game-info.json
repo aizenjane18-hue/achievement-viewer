@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/40c3334f72b04381ce91aec02d4b21ed9ffff2de.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/37fce5985478f87c8d50da9295a1e33a90348c9b.jpg",
       "hidden": false,
-      "percent": "46.1",
+      "percent": "46.0",
       "group": "Base Game"
     },
     "ID_PENDULUM_SWING": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/9bc17fba0622cd238e8390cee2896c309ffb5aab.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/b8b7ed3eb65b37701d4230ec8353a2dfc6185d78.jpg",
       "hidden": false,
-      "percent": "4.2",
+      "percent": "4.1",
       "group": "Base Game"
     },
     "ID_LOCKDOWN_DUEL": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/fcf265fd6211b8c18225ec9e3699e25ab02504e0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/0380bea03eec77f964df6ea3d74263cfd1aa833f.jpg",
       "hidden": false,
-      "percent": "69.1",
+      "percent": "69.0",
       "group": "Base Game"
     },
     "ID_HISTORIAN": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/22f3dbf313d3d7066ef55a91f0717f326365a471.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/36eadf2a0ec5535985ced4913d6ca76e0b076bf5.jpg",
       "hidden": false,
-      "percent": "32.9",
+      "percent": "32.8",
       "group": "Base Game"
     },
     "ID_OBLITERATE": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/9aa9b84414b64f3c7a12af044b549a452823874f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1150640/363ef2fab687ed61123e15c584da786b15dab277.jpg",
       "hidden": false,
-      "percent": "33.2",
+      "percent": "33.1",
       "group": "Base Game"
     }
   },

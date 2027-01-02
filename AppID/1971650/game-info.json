@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ba9c5edf7827ccf3404ea026acea671a0871999e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/0f51448c4c47c45f0012256076f51c07e27e86ad.jpg",
       "hidden": false,
-      "percent": "90.7",
+      "percent": "90.6",
       "group": "Base Game"
     },
     "FIRST_FULL_BOOST_ATTACK": {
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/d2a4f2ff67fe397b68353454c3734bdaf80c3ea5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/db106bd1fdbba3b082b3994e3795dd6d16991a59.jpg",
       "hidden": false,
-      "percent": "77.2",
+      "percent": "77.1",
       "group": "Base Game"
     },
     "ONE_CHAPTER_CLEAR": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3fb02717368c4f6a7a35f024671ec46ac9e2b43a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/54f662b3a3534329d05d79fb9411ec0cd7e64393.jpg",
       "hidden": false,
-      "percent": "78.3",
+      "percent": "78.2",
       "group": "Base Game"
     },
     "FIRST_LINER_SHIP": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/55c49b31c94ed4ebdd09f8432db46a65ad3c6487.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/22998ea86b2b524f74fef47ccfdef6f098963a72.jpg",
       "hidden": false,
-      "percent": "45.7",
+      "percent": "45.6",
       "group": "Base Game"
     },
     "CLEAR_GAK_STORY": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/6dda714a95cc1b3ec91c62c46656c9e8cac47e89.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/082d11f1bfae26067b840d3962d16106c9667d45.jpg",
       "hidden": false,
-      "percent": "26.4",
+      "percent": "26.3",
       "group": "Base Game"
     },
     "CLEAR_ODO_STORY": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/ad31bc986407c978579ae6196968442e0b30e7b5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/468edc2c0023994f655e39a52084b31566a7ce08.jpg",
       "hidden": false,
-      "percent": "24.4",
+      "percent": "24.3",
       "group": "Base Game"
     },
     "CLEAR_SIN_STORY": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/3d7f3b05ff073d35cc35092b313e1657efd0d78a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/f0aefe3c1aecc4d3e69213728f58daa65420a313.jpg",
       "hidden": false,
-      "percent": "43.5",
+      "percent": "43.4",
       "group": "Base Game"
     },
     "CLEAR_ODO_KEN_COUPLE_STORY": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/24c2aa01a172df90925ef7cfbaddfbfa561073f3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/d1366421a9bc5c323badbdfd9ff4491626dbdc96.jpg",
       "hidden": true,
-      "percent": "21.9",
+      "percent": "21.8",
       "group": "Base Game"
     },
     "CLEAR_SIN_TOU_COUPLE_STORY": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/10379af2f044927757d6665cdb12b205697e46f8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/cd25f9883f70014ef5060a0bcd4bdaf28de4b8f1.jpg",
       "hidden": true,
-      "percent": "21.3",
+      "percent": "21.2",
       "group": "Base Game"
     },
     "CLEAR_LAST_CHAPTER": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/06db760585232f14d409322efa51f7c68f78e179.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1971650/d4577484e4d4a4165b9d2dd91062dba60d2471e0.jpg",
       "hidden": false,
-      "percent": "40.7",
+      "percent": "40.6",
       "group": "Base Game"
     },
     "CLEAR_EX_BOSS": {

@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/55f78138dcb77c6f041096ccfbde0ff25f0521eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/c4cda3805e53130260784e123930f430d8cc620d.jpg",
       "hidden": false,
-      "percent": "22.2",
+      "percent": "22.1",
       "group": "Base Game"
     },
     "ACHIEVEMENT02": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/4bc885c0d3d7395623eee8778d17ef4c94e0529c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/3095aa81c2a008b7a992e80384c778e98dd85674.jpg",
       "hidden": false,
-      "percent": "39.4",
+      "percent": "39.3",
       "group": "Base Game"
     },
     "ACHIEVEMENT20": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/b5340b60b34f6b8cfc7cde59fa814f7c4da17b77.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/9e499c9fe5e7d4b0e8870b959df9c669cf5d895f.jpg",
       "hidden": true,
-      "percent": "44.5",
+      "percent": "44.4",
       "group": "Base Game"
     },
     "ACHIEVEMENT48": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/468757c78d9324d372971596853164990a4a5629.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/07c0c0d55bd4a41e624e7a59cdb04e7d3b7069ab.jpg",
       "hidden": true,
-      "percent": "36.5",
+      "percent": "36.4",
       "group": "Base Game"
     },
     "ACHIEVEMENT52": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/c6bb67d0a3ecbf523621d331e185d2415b2ba830.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/579180/8bfab487cc78f098f61b89cc719d6d0ee7b85c07.jpg",
       "hidden": true,
-      "percent": "29.9",
+      "percent": "29.8",
       "group": "Base Game"
     }
   },

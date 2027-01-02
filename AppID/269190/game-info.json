@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/96417f95f2dca8a3e2710188b3299149af6834cf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/33619b2b606f64bc0b73ed7836fe5132c3c8b63c.jpg",
       "hidden": false,
-      "percent": "22.7",
+      "percent": "22.6",
       "group": "Base Game"
     },
     "ForestAggressor": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/0c191260bfb293e87e8a1c884a1fc966f9154a63.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/269190/0302c3736a8821a226a1d223c493f5cfe5936593.jpg",
       "hidden": false,
-      "percent": "58.9",
+      "percent": "59.0",
       "group": "Base Game"
     },
     "Prologue": {
